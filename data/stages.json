@@ -1,0 +1,5209 @@
+{
+  "stages": [
+    {
+      "id": "L1-U01-S1",
+      "level": 1,
+      "unit": 1,
+      "stage": 1,
+      "theme": "활동 & 스포츠",
+      "words": [
+        {
+          "lemma": "can",
+          "definition": "to be able to do something",
+          "meaning_ko": "할 수 있다, 할 줄 알다",
+          "pos": "조동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "swim",
+          "definition": "to move your body through water",
+          "meaning_ko": "수영하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bake",
+          "definition": "to cook food like bread or cookies in an oven",
+          "meaning_ko": "(빵, 쿠키 등을) 굽다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "write",
+          "definition": "to make letters or words on paper",
+          "meaning_ko": "쓰다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "speak",
+          "definition": "to use your voice to say words",
+          "meaning_ko": "말하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "learn",
+          "definition": "to get new knowledge or a new skill",
+          "meaning_ko": "배우다",
+          "pos": "동사",
+          "hint": "l"
+        },
+        {
+          "lemma": "teach",
+          "definition": "to help someone learn something",
+          "meaning_ko": "가르치다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "ride",
+          "definition": "to sit on something and move with it",
+          "meaning_ko": "타다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "cook",
+          "definition": "to make food ready to eat using heat",
+          "meaning_ko": "요리하다",
+          "pos": "동사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L1-U01-S2",
+      "level": 1,
+      "unit": 1,
+      "stage": 2,
+      "theme": "활동 & 스포츠",
+      "words": [
+        {
+          "lemma": "try",
+          "definition": "to work to do something, even if it is hard",
+          "meaning_ko": "시도하다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "win",
+          "definition": "to be first or best in a game or race",
+          "meaning_ko": "이기다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "art",
+          "definition": "drawing, painting, or making beautiful things",
+          "meaning_ko": "미술",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "math",
+          "definition": "the study of numbers and counting",
+          "meaning_ko": "수학",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "camping",
+          "definition": "sleeping outside in a tent for fun",
+          "meaning_ko": "캠핑",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "surfing",
+          "definition": "riding on waves in the sea on a board",
+          "meaning_ko": "서핑",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bowling",
+          "definition": "a game where you roll a ball to knock down pins",
+          "meaning_ko": "볼링",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "fishing",
+          "definition": "trying to catch fish from water",
+          "meaning_ko": "낚시",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "volleyball",
+          "definition": "a game where teams hit a ball over a net",
+          "meaning_ko": "배구",
+          "pos": "명사",
+          "hint": "v"
+        }
+      ]
+    },
+    {
+      "id": "L1-U01-S3",
+      "level": 1,
+      "unit": 1,
+      "stage": 3,
+      "theme": "활동 & 스포츠",
+      "words": [
+        {
+          "lemma": "flute",
+          "definition": "a long, thin instrument you blow to play",
+          "meaning_ko": "플루트",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "violin",
+          "definition": "a small instrument with strings you play with a bow",
+          "meaning_ko": "바이올린",
+          "pos": "명사",
+          "hint": "v"
+        },
+        {
+          "lemma": "trumpet",
+          "definition": "a metal instrument you blow into to make music",
+          "meaning_ko": "트럼펫",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "bike",
+          "definition": "a thing with two wheels that you ride",
+          "meaning_ko": "자전거",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "gym",
+          "definition": "a room or building for sports and exercise",
+          "meaning_ko": "체육관",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "pool",
+          "definition": "a place filled with water for swimming",
+          "meaning_ko": "수영장",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "band",
+          "definition": "a group of people who play music together",
+          "meaning_ko": "밴드",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "story",
+          "definition": "something someone tells or reads about things that happen",
+          "meaning_ko": "이야기",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "well",
+          "definition": "in a good way; with skill",
+          "meaning_ko": "잘",
+          "pos": "부사",
+          "hint": "w"
+        }
+      ]
+    },
+    {
+      "id": "L1-U02-S1",
+      "level": 1,
+      "unit": 2,
+      "stage": 1,
+      "theme": "의류 & 액세서리",
+      "words": [
+        {
+          "lemma": "these",
+          "definition": "the ones here; close to you",
+          "meaning_ko": "이것들",
+          "pos": "대명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "those",
+          "definition": "the ones over there; not close to you",
+          "meaning_ko": "저것들",
+          "pos": "대명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "T-shirt",
+          "definition": "a shirt with short sleeves and no buttons",
+          "meaning_ko": "티셔츠",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "jacket",
+          "definition": "a short coat you wear over your clothes",
+          "meaning_ko": "재킷",
+          "pos": "명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "dress",
+          "definition": "a piece of clothing that covers the body down to the legs",
+          "meaning_ko": "원피스",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "sweater",
+          "definition": "a warm, soft top with long sleeves",
+          "meaning_ko": "스웨터",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "scarf",
+          "definition": "a long piece of cloth you wear around your neck",
+          "meaning_ko": "스카프, 목도리",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "tie",
+          "definition": "a long, thin piece of cloth worn around the neck with a shirt",
+          "meaning_ko": "넥타이",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "belt",
+          "definition": "a band you wear around your waist",
+          "meaning_ko": "벨트",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "pants",
+          "definition": "clothing that covers each leg from the waist down",
+          "meaning_ko": "바지",
+          "pos": "명사",
+          "hint": "p"
+        }
+      ]
+    },
+    {
+      "id": "L1-U02-S2",
+      "level": 1,
+      "unit": 2,
+      "stage": 2,
+      "theme": "의류 & 액세서리",
+      "words": [
+        {
+          "lemma": "shorts",
+          "definition": "short pants that end above the knee",
+          "meaning_ko": "반바지",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "jeans",
+          "definition": "strong pants made of blue cloth",
+          "meaning_ko": "청바지",
+          "pos": "명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "sneakers",
+          "definition": "soft shoes for running and playing",
+          "meaning_ko": "운동화",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "boots",
+          "definition": "strong shoes that cover your feet and part of your legs",
+          "meaning_ko": "부츠",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "glasses",
+          "definition": "things you wear on your face to see better",
+          "meaning_ko": "안경",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "sunglasses",
+          "definition": "dark glasses that keep the sun out of your eyes",
+          "meaning_ko": "선글라스",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "socks",
+          "definition": "soft things you wear on your feet inside shoes",
+          "meaning_ko": "양말",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "gloves",
+          "definition": "things you wear on your hands to keep them warm",
+          "meaning_ko": "장갑",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "shoes",
+          "definition": "things you wear on your feet when you go outside",
+          "meaning_ko": "신발",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "uniform",
+          "definition": "special clothes that a group of people wear",
+          "meaning_ko": "유니폼, 교복",
+          "pos": "명사",
+          "hint": "u"
+        }
+      ]
+    },
+    {
+      "id": "L1-U02-S3",
+      "level": 1,
+      "unit": 2,
+      "stage": 3,
+      "theme": "의류 & 액세서리",
+      "words": [
+        {
+          "lemma": "wear",
+          "definition": "to have clothes, shoes, or glasses on your body",
+          "meaning_ko": "입다, 신다, 쓰다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "style",
+          "definition": "a special way of dressing or looking; a fashion",
+          "meaning_ko": "스타일",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "favorite",
+          "definition": "the one you like the most",
+          "meaning_ko": "가장 좋아하는",
+          "pos": "형용사",
+          "hint": "f"
+        },
+        {
+          "lemma": "popular",
+          "definition": "liked by many people",
+          "meaning_ko": "인기 있는",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "comfortable",
+          "definition": "nice to wear or use; making your body feel good",
+          "meaning_ko": "편안한",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "pink",
+          "definition": "having a light red color",
+          "meaning_ko": "분홍색의",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "purple",
+          "definition": "having the color you get by mixing red and blue",
+          "meaning_ko": "보라색의",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "orange",
+          "definition": "having the color of a carrot",
+          "meaning_ko": "주황색의",
+          "pos": "형용사",
+          "hint": "o"
+        },
+        {
+          "lemma": "navy",
+          "definition": "having a very dark blue color",
+          "meaning_ko": "남색의",
+          "pos": "형용사",
+          "hint": "n"
+        }
+      ]
+    },
+    {
+      "id": "L1-U03-S1",
+      "level": 1,
+      "unit": 3,
+      "stage": 1,
+      "theme": "소유 & 학교 용품",
+      "words": [
+        {
+          "lemma": "whose",
+          "definition": "used to ask who something belongs to",
+          "meaning_ko": "누구의",
+          "pos": "한정사/관사",
+          "hint": "w"
+        },
+        {
+          "lemma": "mine",
+          "definition": "belonging to me",
+          "meaning_ko": "내 것",
+          "pos": "대명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "yours",
+          "definition": "belonging to you",
+          "meaning_ko": "네 것, 너희 것",
+          "pos": "대명사",
+          "hint": "y"
+        },
+        {
+          "lemma": "hers",
+          "definition": "belonging to her",
+          "meaning_ko": "그녀의 것",
+          "pos": "대명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "his",
+          "definition": "belonging to him",
+          "meaning_ko": "그의 것",
+          "pos": "대명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "ours",
+          "definition": "belonging to us",
+          "meaning_ko": "우리의 것",
+          "pos": "대명사",
+          "hint": "o"
+        },
+        {
+          "lemma": "theirs",
+          "definition": "the one that belongs to them",
+          "meaning_ko": "그들의 것",
+          "pos": "대명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "their",
+          "definition": "of them; used before a noun",
+          "meaning_ko": "그들의",
+          "pos": "한정사/관사",
+          "hint": "t"
+        },
+        {
+          "lemma": "its",
+          "definition": "of that thing or animal",
+          "meaning_ko": "그것의",
+          "pos": "한정사/관사",
+          "hint": "i"
+        },
+        {
+          "lemma": "backpack",
+          "definition": "a bag you carry on your back",
+          "meaning_ko": "배낭",
+          "pos": "명사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L1-U03-S2",
+      "level": 1,
+      "unit": 3,
+      "stage": 2,
+      "theme": "소유 & 학교 용품",
+      "words": [
+        {
+          "lemma": "textbook",
+          "definition": "a book you use to study at school",
+          "meaning_ko": "교과서",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "scissors",
+          "definition": "a tool with two blades for cutting",
+          "meaning_ko": "가위",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "pajamas",
+          "definition": "soft clothes you wear to sleep",
+          "meaning_ko": "잠옷",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "slippers",
+          "definition": "soft shoes you wear inside the house",
+          "meaning_ko": "슬리퍼",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "headphones",
+          "definition": "a thing you put on your ears to listen to sound",
+          "meaning_ko": "헤드폰",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "diary",
+          "definition": "a book where you write about your day",
+          "meaning_ko": "일기장",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "locker",
+          "definition": "a small box at school where you keep your things",
+          "meaning_ko": "사물함",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "camera",
+          "definition": "a thing you use to take photos",
+          "meaning_ko": "카메라",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "painting",
+          "definition": "a picture made with paint",
+          "meaning_ko": "그림",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "magazine",
+          "definition": "a thin book with pictures and stories",
+          "meaning_ko": "잡지",
+          "pos": "명사",
+          "hint": "m"
+        }
+      ]
+    },
+    {
+      "id": "L1-U03-S3",
+      "level": 1,
+      "unit": 3,
+      "stage": 3,
+      "theme": "소유 & 학교 용품",
+      "words": [
+        {
+          "lemma": "coin",
+          "definition": "a small, round piece of money made of metal",
+          "meaning_ko": "동전",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "car",
+          "definition": "a thing with four wheels that people drive",
+          "meaning_ko": "자동차",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "garden",
+          "definition": "a place where flowers or plants grow",
+          "meaning_ko": "정원",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "heavy",
+          "definition": "weighing a lot; hard to lift",
+          "meaning_ko": "무거운",
+          "pos": "형용사",
+          "hint": "h"
+        },
+        {
+          "lemma": "light",
+          "definition": "not weighing much; easy to lift",
+          "meaning_ko": "가벼운",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "beautiful",
+          "definition": "very pretty; nice to look at",
+          "meaning_ko": "아름다운",
+          "pos": "형용사",
+          "hint": "b"
+        },
+        {
+          "lemma": "dirty",
+          "definition": "not clean",
+          "meaning_ko": "더러운",
+          "pos": "형용사",
+          "hint": "d"
+        },
+        {
+          "lemma": "little",
+          "definition": "small in size",
+          "meaning_ko": "작은",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "belong",
+          "definition": "to be owned by someone",
+          "meaning_ko": "~의 것이다, 속하다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "thing",
+          "definition": "something you can see or touch",
+          "meaning_ko": "것",
+          "pos": "명사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L1-U04-S1",
+      "level": 1,
+      "unit": 4,
+      "stage": 1,
+      "theme": "학교 과목 & 요일",
+      "words": [
+        {
+          "lemma": "subject",
+          "definition": "something you study at school",
+          "meaning_ko": "과목",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "English",
+          "definition": "the language people speak in many countries around the world",
+          "meaning_ko": "영어",
+          "pos": "고유명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "science",
+          "definition": "the study of how things in nature work",
+          "meaning_ko": "과학",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "history",
+          "definition": "the study of things that happened long ago",
+          "meaning_ko": "역사",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "P.E.",
+          "definition": "Physical Education; a class at school where you do sports",
+          "meaning_ko": "체육",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "Monday",
+          "definition": "the first day of the work week",
+          "meaning_ko": "월요일",
+          "pos": "고유명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "Tuesday",
+          "definition": "the second day of the work week",
+          "meaning_ko": "화요일",
+          "pos": "고유명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "Wednesday",
+          "definition": "the third day of the work week; the middle of the week",
+          "meaning_ko": "수요일",
+          "pos": "고유명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "Thursday",
+          "definition": "the fourth day of the work week",
+          "meaning_ko": "목요일",
+          "pos": "고유명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "Friday",
+          "definition": "the fifth and last day of the work week",
+          "meaning_ko": "금요일",
+          "pos": "고유명사",
+          "hint": "f"
+        }
+      ]
+    },
+    {
+      "id": "L1-U04-S2",
+      "level": 1,
+      "unit": 4,
+      "stage": 2,
+      "theme": "학교 과목 & 요일",
+      "words": [
+        {
+          "lemma": "Saturday",
+          "definition": "the first day of the weekend",
+          "meaning_ko": "토요일",
+          "pos": "고유명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "Sunday",
+          "definition": "the second and last day of the weekend",
+          "meaning_ko": "일요일",
+          "pos": "고유명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "time",
+          "definition": "what a clock shows in hours and minutes",
+          "meaning_ko": "시간",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "timetable",
+          "definition": "a list that shows when classes are each day",
+          "meaning_ko": "시간표",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "when",
+          "definition": "used to ask about what time something happens",
+          "meaning_ko": "언제",
+          "pos": "부사",
+          "hint": "w"
+        },
+        {
+          "lemma": "start",
+          "definition": "to begin doing something",
+          "meaning_ko": "시작하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "end",
+          "definition": "to stop or be over",
+          "meaning_ko": "끝나다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "first",
+          "definition": "coming before all others",
+          "meaning_ko": "첫 번째의",
+          "pos": "형용사",
+          "hint": "f"
+        },
+        {
+          "lemma": "next",
+          "definition": "coming right after this one",
+          "meaning_ko": "다음의",
+          "pos": "형용사",
+          "hint": "n"
+        },
+        {
+          "lemma": "interesting",
+          "definition": "fun to learn about or think about",
+          "meaning_ko": "흥미로운",
+          "pos": "형용사",
+          "hint": "i"
+        }
+      ]
+    },
+    {
+      "id": "L1-U04-S3",
+      "level": 1,
+      "unit": 4,
+      "stage": 3,
+      "theme": "학교 과목 & 요일",
+      "words": [
+        {
+          "lemma": "easy",
+          "definition": "not hard to do or understand",
+          "meaning_ko": "쉬운",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "exciting",
+          "definition": "making you feel happy and full of energy",
+          "meaning_ko": "신나는",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "boring",
+          "definition": "not interesting; making you feel tired",
+          "meaning_ko": "지루한",
+          "pos": "형용사",
+          "hint": "b"
+        },
+        {
+          "lemma": "bush",
+          "definition": "having a lot to do",
+          "meaning_ko": "바쁜",
+          "pos": "형용사",
+          "hint": "b"
+        },
+        {
+          "lemma": "difficult",
+          "definition": "needing a lot of time and work to do",
+          "meaning_ko": "어려운",
+          "pos": "형용사",
+          "hint": "d"
+        },
+        {
+          "lemma": "think",
+          "definition": "to use your mind to have an idea",
+          "meaning_ko": "생각하다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "but",
+          "definition": "used to show that the next part is different",
+          "meaning_ko": "하지만",
+          "pos": "등위 접속사",
+          "hint": "b"
+        },
+        {
+          "lemma": "thirty",
+          "definition": "the number 30",
+          "meaning_ko": "30, 서른",
+          "pos": "수사",
+          "hint": "t"
+        },
+        {
+          "lemma": "forty",
+          "definition": "the number 40",
+          "meaning_ko": "40, 마흔",
+          "pos": "수사",
+          "hint": "f"
+        },
+        {
+          "lemma": "fifty",
+          "definition": "the number 50",
+          "meaning_ko": "50, 쉰",
+          "pos": "수사",
+          "hint": "f"
+        }
+      ]
+    },
+    {
+      "id": "L1-U05-S1",
+      "level": 1,
+      "unit": 5,
+      "stage": 1,
+      "theme": "음식 & 학교 식당",
+      "words": [
+        {
+          "lemma": "some",
+          "definition": "a few; a little; not a lot",
+          "meaning_ko": "조금의",
+          "pos": "한정사/관사",
+          "hint": "s"
+        },
+        {
+          "lemma": "many",
+          "definition": "a large number of",
+          "meaning_ko": "많은",
+          "pos": "한정사/관사",
+          "hint": "m"
+        },
+        {
+          "lemma": "any",
+          "definition": "used in questions and with 'not' to talk about an amount",
+          "meaning_ko": "(의문문/부정문) 어떤, 조금",
+          "pos": "한정사/관사",
+          "hint": "a"
+        },
+        {
+          "lemma": "left",
+          "definition": "still there; not used or eaten yet",
+          "meaning_ko": "남은",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "cafeteria",
+          "definition": "a room at school where you eat lunch",
+          "meaning_ko": "급식실, 구내식당",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "menu",
+          "definition": "a list of food you can choose from",
+          "meaning_ko": "메뉴",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "table",
+          "definition": "a flat piece of furniture with legs you eat or work on",
+          "meaning_ko": "식탁",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "bench",
+          "definition": "a long seat for two or more people",
+          "meaning_ko": "벤치",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "tray",
+          "definition": "a flat thing you use to carry food and drinks",
+          "meaning_ko": "쟁반",
+          "pos": "명사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L1-U05-S2",
+      "level": 1,
+      "unit": 5,
+      "stage": 2,
+      "theme": "음식 & 학교 식당",
+      "words": [
+        {
+          "lemma": "napkin",
+          "definition": "a piece of paper or cloth you use to clean your mouth",
+          "meaning_ko": "냅킨",
+          "pos": "명사",
+          "hint": "n"
+        },
+        {
+          "lemma": "fork",
+          "definition": "a tool with sharp points for picking up food",
+          "meaning_ko": "포크",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "knife",
+          "definition": "a tool with a sharp edge for cutting food",
+          "meaning_ko": "나이프, 칼",
+          "pos": "명사",
+          "hint": "k"
+        },
+        {
+          "lemma": "spoon",
+          "definition": "a tool with a round part for eating soup",
+          "meaning_ko": "숟가락",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "chopsticks",
+          "definition": "two thin sticks used to pick up food",
+          "meaning_ko": "젓가락",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "cup",
+          "definition": "a small thing you drink from, with a handle",
+          "meaning_ko": "컵",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "glass",
+          "definition": "a clear cup made of a hard, see-through material",
+          "meaning_ko": "유리컵",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "bowl",
+          "definition": "a round, deep dish for food like soup",
+          "meaning_ko": "그릇",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "plate",
+          "definition": "a flat, round dish for food",
+          "meaning_ko": "접시",
+          "pos": "명사",
+          "hint": "p"
+        }
+      ]
+    },
+    {
+      "id": "L1-U05-S3",
+      "level": 1,
+      "unit": 5,
+      "stage": 3,
+      "theme": "음식 & 학교 식당",
+      "words": [
+        {
+          "lemma": "seat",
+          "definition": "a place where you sit",
+          "meaning_ko": "자리, 좌석",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "lunchbox",
+          "definition": "a box you carry your lunch in",
+          "meaning_ko": "도시락",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "soup",
+          "definition": "hot food made of water and other things you eat with a spoon",
+          "meaning_ko": "수프",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bread",
+          "definition": "a common food made from flour and baked",
+          "meaning_ko": "빵",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "pasta",
+          "definition": "a food made from flour and water in many shapes",
+          "meaning_ko": "파스타",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "curry",
+          "definition": "a warm, yellow food with rice",
+          "meaning_ko": "카레",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "rice",
+          "definition": "small, white food that comes from a plant",
+          "meaning_ko": "밥",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "person",
+          "definition": "one man, woman, or child",
+          "meaning_ko": "사람",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "people",
+          "definition": "more than one person; men, women, and children",
+          "meaning_ko": "사람들",
+          "pos": "명사",
+          "hint": "p"
+        }
+      ]
+    },
+    {
+      "id": "L1-U06-S1",
+      "level": 1,
+      "unit": 6,
+      "stage": 1,
+      "theme": "인터넷 & 기술",
+      "words": [
+        {
+          "lemma": "enjoy",
+          "definition": "to like doing something; to have fun with it",
+          "meaning_ko": "즐기다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "post",
+          "definition": "to put a photo or words on the internet",
+          "meaning_ko": "게시하다, 올리다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "chat",
+          "definition": "to talk with someone by sending short messages",
+          "meaning_ko": "채팅하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "check",
+          "definition": "to look at something to see if it is right",
+          "meaning_ko": "확인하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "scroll",
+          "definition": "to move up or down on a screen with your finger",
+          "meaning_ko": "스크롤하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "wait",
+          "definition": "to stay until something happens",
+          "meaning_ko": "기다리다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "miss",
+          "definition": "to not see or get something in time",
+          "meaning_ko": "놓치다",
+          "pos": "동사",
+          "hint": "m"
+        },
+        {
+          "lemma": "waste",
+          "definition": "to use something in a bad way; to not use well",
+          "meaning_ko": "낭비하다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "delete",
+          "definition": "to remove something so it is gone",
+          "meaning_ko": "삭제하다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "keep",
+          "definition": "to go on doing something; to not stop",
+          "meaning_ko": "계속 ~하다",
+          "pos": "동사",
+          "hint": "k"
+        }
+      ]
+    },
+    {
+      "id": "L1-U06-S2",
+      "level": 1,
+      "unit": 6,
+      "stage": 2,
+      "theme": "인터넷 & 기술",
+      "words": [
+        {
+          "lemma": "lose",
+          "definition": "to not win a game",
+          "meaning_ko": "지다, 잃다",
+          "pos": "동사",
+          "hint": "l"
+        },
+        {
+          "lemma": "use",
+          "definition": "to do something with a tool or thing",
+          "meaning_ko": "사용하다",
+          "pos": "동사",
+          "hint": "u"
+        },
+        {
+          "lemma": "send",
+          "definition": "to make something go to another person",
+          "meaning_ko": "보내다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "get",
+          "definition": "to receive something from someone",
+          "meaning_ko": "받다, 얻다",
+          "pos": "동사",
+          "hint": "g"
+        },
+        {
+          "lemma": "share",
+          "definition": "to give part of something to others",
+          "meaning_ko": "나누다, 공유하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "reply",
+          "definition": "a message you send back to someone",
+          "meaning_ko": "답장",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "internet",
+          "definition": "a system that lets people around the world share information",
+          "meaning_ko": "인터넷",
+          "pos": "명사",
+          "hint": "i"
+        },
+        {
+          "lemma": "app",
+          "definition": "a program on a phone or tablet",
+          "meaning_ko": "앱",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "message",
+          "definition": "words you send to someone",
+          "meaning_ko": "메시지",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "same",
+          "definition": "not different; like another one",
+          "meaning_ko": "같은",
+          "pos": "형용사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L1-U06-S3",
+      "level": 1,
+      "unit": 6,
+      "stage": 3,
+      "theme": "인터넷 & 기술",
+      "words": [
+        {
+          "lemma": "different",
+          "definition": "not the same",
+          "meaning_ko": "다른",
+          "pos": "형용사",
+          "hint": "d"
+        },
+        {
+          "lemma": "mobile",
+          "definition": "able to be carried and used anywhere",
+          "meaning_ko": "모바일의",
+          "pos": "형용사",
+          "hint": "m"
+        },
+        {
+          "lemma": "much",
+          "definition": "a lot; to a great extent",
+          "meaning_ko": "많이",
+          "pos": "부사",
+          "hint": "m"
+        },
+        {
+          "lemma": "always",
+          "definition": "at all times; every time",
+          "meaning_ko": "항상",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "usually",
+          "definition": "most of the time",
+          "meaning_ko": "보통",
+          "pos": "부사",
+          "hint": "u"
+        },
+        {
+          "lemma": "online",
+          "definition": "on the internet",
+          "meaning_ko": "온라인으로",
+          "pos": "부사",
+          "hint": "o"
+        },
+        {
+          "lemma": "during",
+          "definition": "in the time when something is happening",
+          "meaning_ko": "~동안",
+          "pos": "전치사",
+          "hint": "d"
+        },
+        {
+          "lemma": "before",
+          "definition": "at a time earlier than something",
+          "meaning_ko": "~전에",
+          "pos": "전치사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L1-U07-S1",
+      "level": 1,
+      "unit": 7,
+      "stage": 1,
+      "theme": "여행 & 교통수단",
+      "words": [
+        {
+          "lemma": "hope",
+          "definition": "to want something good to happen",
+          "meaning_ko": "바라다, 희망하다",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "plan",
+          "definition": "to think about what you will do before you do it",
+          "meaning_ko": "계획하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "travel",
+          "definition": "to go from one place to another far away",
+          "meaning_ko": "여행하다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "pack",
+          "definition": "to put things into a bag or box for a trip",
+          "meaning_ko": "짐을 싸다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "book",
+          "definition": "to ask to keep a seat or room for you",
+          "meaning_ko": "예약하다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "fly",
+          "definition": "to move through the air",
+          "meaning_ko": "비행하다, 날다",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "take",
+          "definition": "to use a bus, train, or taxi to go somewhere",
+          "meaning_ko": "타다, 가지고 가다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "visit",
+          "definition": "to go to a place or person to see them",
+          "meaning_ko": "방문하다",
+          "pos": "동사",
+          "hint": "v"
+        },
+        {
+          "lemma": "bus",
+          "definition": "a big car that carries many people on the road",
+          "meaning_ko": "버스",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "train",
+          "definition": "a long vehicle that runs on tracks and carries people",
+          "meaning_ko": "기차",
+          "pos": "명사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L1-U07-S2",
+      "level": 1,
+      "unit": 7,
+      "stage": 2,
+      "theme": "여행 & 교통수단",
+      "words": [
+        {
+          "lemma": "subway",
+          "definition": "a train that goes under the ground in a city",
+          "meaning_ko": "지하철",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "taxi",
+          "definition": "a car you pay to ride in",
+          "meaning_ko": "택시",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "plane",
+          "definition": "a big machine that flies in the sky",
+          "meaning_ko": "비행기",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "ship",
+          "definition": "a very big boat that crosses the ocean",
+          "meaning_ko": "배",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bicycle",
+          "definition": "a thing with two wheels that you ride by pushing pedals",
+          "meaning_ko": "자전거",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "motorcycle",
+          "definition": "a fast thing with two wheels and an engine",
+          "meaning_ko": "오토바이",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "beach",
+          "definition": "a place with sand next to the sea",
+          "meaning_ko": "해변",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "mountain",
+          "definition": "very high land with rocks and trees",
+          "meaning_ko": "산",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "ocean",
+          "definition": "a very large area of salt water",
+          "meaning_ko": "바다, 대양",
+          "pos": "명사",
+          "hint": "o"
+        },
+        {
+          "lemma": "country",
+          "definition": "a land with its own people and government",
+          "meaning_ko": "나라",
+          "pos": "명사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L1-U07-S3",
+      "level": 1,
+      "unit": 7,
+      "stage": 3,
+      "theme": "여행 & 교통수단",
+      "words": [
+        {
+          "lemma": "city",
+          "definition": "a big place where many people live and work",
+          "meaning_ko": "도시",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "hotel",
+          "definition": "a place where you pay to sleep when you travel",
+          "meaning_ko": "호텔",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "passport",
+          "definition": "a small book that shows who you are when you travel to another country",
+          "meaning_ko": "여권",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "ticket",
+          "definition": "a paper that lets you ride a bus or enter a place",
+          "meaning_ko": "표, 티켓",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "alone",
+          "definition": "with no other people; by yourself",
+          "meaning_ko": "혼자",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "someday",
+          "definition": "at a time in the future, but not now",
+          "meaning_ko": "언젠가",
+          "pos": "부사",
+          "hint": "s"
+        },
+        {
+          "lemma": "place",
+          "definition": "a point or area; where something is",
+          "meaning_ko": "장소",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "from",
+          "definition": "used to show where something starts",
+          "meaning_ko": "~에서",
+          "pos": "전치사",
+          "hint": "f"
+        }
+      ]
+    },
+    {
+      "id": "L1-U08-S1",
+      "level": 1,
+      "unit": 8,
+      "stage": 1,
+      "theme": "집 공간 & 행사",
+      "words": [
+        {
+          "lemma": "where",
+          "definition": "used to ask about a place",
+          "meaning_ko": "어디",
+          "pos": "대명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "who",
+          "definition": "used to ask about a person",
+          "meaning_ko": "누구",
+          "pos": "대명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "wish",
+          "definition": "something you hope will come true",
+          "meaning_ko": "소원",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "kitchen",
+          "definition": "a room where you cook food",
+          "meaning_ko": "부엌",
+          "pos": "명사",
+          "hint": "k"
+        },
+        {
+          "lemma": "balcony",
+          "definition": "a small area outside a window where you can stand",
+          "meaning_ko": "발코니",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "basement",
+          "definition": "a room under the ground floor of a building",
+          "meaning_ko": "지하실",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "yard",
+          "definition": "an open area next to a house",
+          "meaning_ko": "마당",
+          "pos": "명사",
+          "hint": "y"
+        },
+        {
+          "lemma": "concert",
+          "definition": "a show where people play music for others",
+          "meaning_ko": "콘서트",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "guest",
+          "definition": "a person you ask to come to your home or party",
+          "meaning_ko": "손님",
+          "pos": "명사",
+          "hint": "g"
+        }
+      ]
+    },
+    {
+      "id": "L1-U08-S2",
+      "level": 1,
+      "unit": 8,
+      "stage": 2,
+      "theme": "집 공간 & 행사",
+      "words": [
+        {
+          "lemma": "cupcake",
+          "definition": "a small, round cake for one person",
+          "meaning_ko": "컵케이크",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "candle",
+          "definition": "a stick that gives light when you burn it",
+          "meaning_ko": "초, 양초",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "gift",
+          "definition": "something you give to make someone happy",
+          "meaning_ko": "선물",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "photo",
+          "definition": "a picture you take with a camera",
+          "meaning_ko": "사진",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "secret",
+          "definition": "something you do not tell other people",
+          "meaning_ko": "비밀",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "address",
+          "definition": "the name of the place where you live",
+          "meaning_ko": "주소",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "clown",
+          "definition": "a funny person who makes people laugh",
+          "meaning_ko": "광대",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "invite",
+          "definition": "to ask someone to come to your party or home",
+          "meaning_ko": "초대하다",
+          "pos": "동사",
+          "hint": "i"
+        },
+        {
+          "lemma": "bring",
+          "definition": "to carry something and come with it",
+          "meaning_ko": "가져오다",
+          "pos": "동사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L1-U08-S3",
+      "level": 1,
+      "unit": 8,
+      "stage": 3,
+      "theme": "집 공간 & 행사",
+      "words": [
+        {
+          "lemma": "surprise",
+          "definition": "to do something unexpected",
+          "meaning_ko": "놀라게 하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "decorate",
+          "definition": "to make a place look nice with pretty things",
+          "meaning_ko": "장식하다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "wrap",
+          "definition": "to cover something with paper",
+          "meaning_ko": "포장하다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "unwrap",
+          "definition": "to take the paper off something",
+          "meaning_ko": "포장을 풀다",
+          "pos": "동사",
+          "hint": "u"
+        },
+        {
+          "lemma": "gold",
+          "definition": "having the bright yellow color of gold",
+          "meaning_ko": "금색의",
+          "pos": "형용사",
+          "hint": "g"
+        },
+        {
+          "lemma": "special",
+          "definition": "not like other days or things; important to you",
+          "meaning_ko": "특별한",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "excited",
+          "definition": "feeling very happy about something that will happen",
+          "meaning_ko": "신이 난",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "yourself",
+          "definition": "you and no one else",
+          "meaning_ko": "너 자신",
+          "pos": "대명사",
+          "hint": "y"
+        }
+      ]
+    },
+    {
+      "id": "L1-U09-S1",
+      "level": 1,
+      "unit": 9,
+      "stage": 1,
+      "theme": "일상 루틴",
+      "words": [
+        {
+          "lemma": "often",
+          "definition": "many times; again and again",
+          "meaning_ko": "자주",
+          "pos": "부사",
+          "hint": "o"
+        },
+        {
+          "lemma": "sometimes",
+          "definition": "not always; only at some times",
+          "meaning_ko": "가끔",
+          "pos": "부사",
+          "hint": "s"
+        },
+        {
+          "lemma": "never",
+          "definition": "not at any time; not ever",
+          "meaning_ko": "절대 ~않다",
+          "pos": "부사",
+          "hint": "n"
+        },
+        {
+          "lemma": "every",
+          "definition": "each one; all",
+          "meaning_ko": "매~, 모든",
+          "pos": "한정사/관사",
+          "hint": "e"
+        },
+        {
+          "lemma": "once",
+          "definition": "one time",
+          "meaning_ko": "한 번",
+          "pos": "부사",
+          "hint": "o"
+        },
+        {
+          "lemma": "twice",
+          "definition": "two times",
+          "meaning_ko": "두 번",
+          "pos": "부사",
+          "hint": "t"
+        },
+        {
+          "lemma": "early",
+          "definition": "before the usual time; not late",
+          "meaning_ko": "일찍",
+          "pos": "부사",
+          "hint": "e"
+        },
+        {
+          "lemma": "around",
+          "definition": "about; close to a time or number",
+          "meaning_ko": "~쯤",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "alarm",
+          "definition": "a sound that wakes you up in the morning",
+          "meaning_ko": "알람",
+          "pos": "명사",
+          "hint": "a"
+        }
+      ]
+    },
+    {
+      "id": "L1-U09-S2",
+      "level": 1,
+      "unit": 9,
+      "stage": 2,
+      "theme": "일상 루틴",
+      "words": [
+        {
+          "lemma": "snooze",
+          "definition": "a feature on an alarm that lets you sleep a few more minutes",
+          "meaning_ko": "스누즈 (알람 다시 울림)",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "button",
+          "definition": "a small thing you push to make something work",
+          "meaning_ko": "버튼",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "hair",
+          "definition": "the thin things that grow on your head",
+          "meaning_ko": "머리카락",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "weekday",
+          "definition": "any day from Monday to Friday",
+          "meaning_ko": "평일",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "weekend",
+          "definition": "Saturday and Sunday",
+          "meaning_ko": "주말",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "toothbrush",
+          "definition": "a small brush you use to clean your teeth",
+          "meaning_ko": "칫솔",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "toothpaste",
+          "definition": "a soft thing you put on a toothbrush to clean your teeth",
+          "meaning_ko": "치약",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "towel",
+          "definition": "a soft cloth you use to dry your body",
+          "meaning_ko": "수건",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "bathroom",
+          "definition": "a room with a toilet and a place to wash",
+          "meaning_ko": "화장실",
+          "pos": "명사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L1-U09-S3",
+      "level": 1,
+      "unit": 9,
+      "stage": 3,
+      "theme": "일상 루틴",
+      "words": [
+        {
+          "lemma": "bedroom",
+          "definition": "a room where you sleep",
+          "meaning_ko": "침실",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "routine",
+          "definition": "things you do the same way every day",
+          "meaning_ko": "루틴, 일과",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "skip",
+          "definition": "to not do something you usually do",
+          "meaning_ko": "거르다, 건너뛰다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "rush",
+          "definition": "to move or do something very fast",
+          "meaning_ko": "서두르다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "hit",
+          "definition": "to strike something with force; to press hard",
+          "meaning_ko": "누르다, 치다",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "brush",
+          "definition": "to clean or make neat using a brush",
+          "meaning_ko": "닦다, 빗다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "wash",
+          "definition": "to make clean with water",
+          "meaning_ko": "씻다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "forget",
+          "definition": "to not remember something",
+          "meaning_ko": "잊다",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "oversleep",
+          "definition": "to sleep longer than you should",
+          "meaning_ko": "늦잠자다",
+          "pos": "동사",
+          "hint": "o"
+        }
+      ]
+    },
+    {
+      "id": "L1-U10-S1",
+      "level": 1,
+      "unit": 10,
+      "stage": 1,
+      "theme": "쇼핑 & 돈",
+      "words": [
+        {
+          "lemma": "money",
+          "definition": "coins and paper you use to buy things",
+          "meaning_ko": "돈",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "price",
+          "definition": "how much money something costs",
+          "meaning_ko": "가격",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "sale",
+          "definition": "a time when a store sells things for less money",
+          "meaning_ko": "세일, 할인",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "change",
+          "definition": "the money you get back when you pay too much",
+          "meaning_ko": "거스름돈",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "size",
+          "definition": "how big or small something is",
+          "meaning_ko": "사이즈, 크기",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "shopping",
+          "definition": "going to stores to buy things",
+          "meaning_ko": "쇼핑",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "small",
+          "definition": "not big in size",
+          "meaning_ko": "작은",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "receipt",
+          "definition": "a paper that shows what you bought and how much you paid",
+          "meaning_ko": "영수증",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "cash",
+          "definition": "money in the form of coins and paper",
+          "meaning_ko": "현금",
+          "pos": "명사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L1-U10-S2",
+      "level": 1,
+      "unit": 10,
+      "stage": 2,
+      "theme": "쇼핑 & 돈",
+      "words": [
+        {
+          "lemma": "dollar",
+          "definition": "money used in America and some other countries",
+          "meaning_ko": "달러",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "cent",
+          "definition": "a very small part of a dollar",
+          "meaning_ko": "센트",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "cart",
+          "definition": "a big basket on wheels you push in a store",
+          "meaning_ko": "카트",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "basket",
+          "definition": "a thing you carry to hold items when you shop",
+          "meaning_ko": "바구니",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "large",
+          "definition": "very big",
+          "meaning_ko": "큰",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "medium",
+          "definition": "not big and not small; in the middle",
+          "meaning_ko": "중간의",
+          "pos": "형용사",
+          "hint": "m"
+        },
+        {
+          "lemma": "cheap",
+          "definition": "not costing a lot of money",
+          "meaning_ko": "싼",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "expensive",
+          "definition": "costing a lot of money",
+          "meaning_ko": "비싼",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "high",
+          "definition": "far up from the ground; or above the usual level or amount",
+          "meaning_ko": "높은",
+          "pos": "형용사",
+          "hint": "h"
+        }
+      ]
+    },
+    {
+      "id": "L1-U10-S3",
+      "level": 1,
+      "unit": 10,
+      "stage": 3,
+      "theme": "쇼핑 & 돈",
+      "words": [
+        {
+          "lemma": "low",
+          "definition": "close to the ground; or below the usual level or amount",
+          "meaning_ko": "낮은",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "hundred",
+          "definition": "the number 100",
+          "meaning_ko": "백, 100",
+          "pos": "수사",
+          "hint": "h"
+        },
+        {
+          "lemma": "thousand",
+          "definition": "the number 1,000",
+          "meaning_ko": "천, 1000",
+          "pos": "수사",
+          "hint": "t"
+        },
+        {
+          "lemma": "pick",
+          "definition": "to choose the one you want",
+          "meaning_ko": "고르다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "buy",
+          "definition": "to give money to get something",
+          "meaning_ko": "사다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "pay",
+          "definition": "to give money for something",
+          "meaning_ko": "지불하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "sell",
+          "definition": "to give something to someone for money",
+          "meaning_ko": "팔다",
+          "pos": "동사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L1-U11-S1",
+      "level": 1,
+      "unit": 11,
+      "stage": 1,
+      "theme": "공부 & 학교 활동",
+      "words": [
+        {
+          "lemma": "test",
+          "definition": "a set of questions to show what you know",
+          "meaning_ko": "시험",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "exam",
+          "definition": "a big test at the end of a class",
+          "meaning_ko": "시험",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "project",
+          "definition": "a big piece of work you do for school",
+          "meaning_ko": "프로젝트",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "presentation",
+          "definition": "a talk you give in front of people",
+          "meaning_ko": "발표",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "note",
+          "definition": "words you write down to remember something",
+          "meaning_ko": "노트, 필기",
+          "pos": "명사",
+          "hint": "n"
+        },
+        {
+          "lemma": "homework",
+          "definition": "school work you do at home",
+          "meaning_ko": "숙제",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "question",
+          "definition": "something you ask to learn or know more",
+          "meaning_ko": "질문",
+          "pos": "명사",
+          "hint": "q"
+        },
+        {
+          "lemma": "answer",
+          "definition": "what you say or write when someone asks you something",
+          "meaning_ko": "대답",
+          "pos": "명사",
+          "hint": "a"
+        }
+      ]
+    },
+    {
+      "id": "L1-U11-S2",
+      "level": 1,
+      "unit": 11,
+      "stage": 2,
+      "theme": "공부 & 학교 활동",
+      "words": [
+        {
+          "lemma": "problem",
+          "definition": "something you need to think about and solve",
+          "meaning_ko": "문제",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "library",
+          "definition": "a place with many books you can read or borrow",
+          "meaning_ko": "도서관",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "classroom",
+          "definition": "a room at school where students learn",
+          "meaning_ko": "교실",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "meeting",
+          "definition": "a time when people come together to talk",
+          "meaning_ko": "모임",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "website",
+          "definition": "a page on the internet with information",
+          "meaning_ko": "웹사이트",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "speech",
+          "definition": "a talk you give to a group of people",
+          "meaning_ko": "발표, 연설",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "prepare",
+          "definition": "to get ready for something",
+          "meaning_ko": "준비하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "review",
+          "definition": "to study something again to remember it",
+          "meaning_ko": "복습하다",
+          "pos": "동사",
+          "hint": "r"
+        }
+      ]
+    },
+    {
+      "id": "L1-U11-S3",
+      "level": 1,
+      "unit": 11,
+      "stage": 3,
+      "theme": "공부 & 학교 활동",
+      "words": [
+        {
+          "lemma": "work",
+          "definition": "to use effort to do or make something",
+          "meaning_ko": "일하다, 작업하다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "solve",
+          "definition": "to find the answer to a problem",
+          "meaning_ko": "풀다, 해결하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "practice",
+          "definition": "to do something again and again to get better",
+          "meaning_ko": "연습하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "memorize",
+          "definition": "to learn something so you can say it without looking",
+          "meaning_ko": "암기하다",
+          "pos": "동사",
+          "hint": "m"
+        },
+        {
+          "lemma": "tonight",
+          "definition": "on this night; this evening",
+          "meaning_ko": "오늘 밤",
+          "pos": "부사",
+          "hint": "t"
+        },
+        {
+          "lemma": "hard",
+          "definition": "with a lot of effort",
+          "meaning_ko": "열심히",
+          "pos": "부사",
+          "hint": "h"
+        },
+        {
+          "lemma": "there",
+          "definition": "at or in that place",
+          "meaning_ko": "거기에서",
+          "pos": "부사",
+          "hint": "t"
+        },
+        {
+          "lemma": "anything",
+          "definition": "any thing at all",
+          "meaning_ko": "무엇이든, 아무것",
+          "pos": "대명사",
+          "hint": "a"
+        }
+      ]
+    },
+    {
+      "id": "L1-U12-S1",
+      "level": 1,
+      "unit": 12,
+      "stage": 1,
+      "theme": "월, 공휴일 & 축제",
+      "words": [
+        {
+          "lemma": "January",
+          "definition": "the first month of the year",
+          "meaning_ko": "1월",
+          "pos": "고유명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "February",
+          "definition": "the second month of the year",
+          "meaning_ko": "2월",
+          "pos": "고유명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "March",
+          "definition": "the third month of the year",
+          "meaning_ko": "3월",
+          "pos": "고유명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "April",
+          "definition": "the fourth month of the year",
+          "meaning_ko": "4월",
+          "pos": "고유명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "May",
+          "definition": "the fifth month of the year",
+          "meaning_ko": "5월",
+          "pos": "고유명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "June",
+          "definition": "the sixth month of the year",
+          "meaning_ko": "6월",
+          "pos": "고유명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "July",
+          "definition": "the seventh month of the year",
+          "meaning_ko": "7월",
+          "pos": "고유명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "August",
+          "definition": "the eighth month of the year",
+          "meaning_ko": "8월",
+          "pos": "고유명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "September",
+          "definition": "the ninth month of the year",
+          "meaning_ko": "9월",
+          "pos": "고유명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "October",
+          "definition": "the tenth month of the year",
+          "meaning_ko": "10월",
+          "pos": "고유명사",
+          "hint": "o"
+        }
+      ]
+    },
+    {
+      "id": "L1-U12-S2",
+      "level": 1,
+      "unit": 12,
+      "stage": 2,
+      "theme": "월, 공휴일 & 축제",
+      "words": [
+        {
+          "lemma": "November",
+          "definition": "the eleventh month of the year",
+          "meaning_ko": "11월",
+          "pos": "고유명사",
+          "hint": "n"
+        },
+        {
+          "lemma": "December",
+          "definition": "the twelfth and last month of the year",
+          "meaning_ko": "12월",
+          "pos": "고유명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "date",
+          "definition": "the day, month, and year when something happens",
+          "meaning_ko": "날짜",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "holiday",
+          "definition": "a special day when you do not go to school or work",
+          "meaning_ko": "공휴일, 휴일",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "year",
+          "definition": "twelve months from January to December",
+          "meaning_ko": "해, 년",
+          "pos": "명사",
+          "hint": "y"
+        },
+        {
+          "lemma": "festival",
+          "definition": "a special time when people have fun together",
+          "meaning_ko": "축제",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "costume",
+          "definition": "special clothes you wear to look like someone else",
+          "meaning_ko": "의상, 복장",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "pie",
+          "definition": "a baked food with a crust and filling inside",
+          "meaning_ko": "파이",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "pumpkin",
+          "definition": "a big, round, orange fruit",
+          "meaning_ko": "호박",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "flower",
+          "definition": "the pretty, colored part of a plant",
+          "meaning_ko": "꽃",
+          "pos": "명사",
+          "hint": "f"
+        }
+      ]
+    },
+    {
+      "id": "L1-U12-S3",
+      "level": 1,
+      "unit": 12,
+      "stage": 3,
+      "theme": "월, 공휴일 & 축제",
+      "words": [
+        {
+          "lemma": "fireworks",
+          "definition": "lights that go up in the sky and make bright colors",
+          "meaning_ko": "불꽃놀이",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "midnight",
+          "definition": "twelve o'clock at night; the middle of the night",
+          "meaning_ko": "자정",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "meal",
+          "definition": "food you eat at a certain time of day",
+          "meaning_ko": "식사",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "tree",
+          "definition": "a big plant with a trunk and branches",
+          "meaning_ko": "나무",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "decoration",
+          "definition": "pretty things you put up to make a place look nice",
+          "meaning_ko": "장식, 장식품",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "celebrate",
+          "definition": "to do something fun for a special day",
+          "meaning_ko": "축하하다, 기념하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "exchange",
+          "definition": "to give something and get something back",
+          "meaning_ko": "교환하다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "thankful",
+          "definition": "feeling glad about something good",
+          "meaning_ko": "감사하는",
+          "pos": "형용사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L2-U01-S1",
+      "level": 2,
+      "unit": 1,
+      "stage": 1,
+      "theme": "실수 & 감정",
+      "words": [
+        {
+          "lemma": "mistake",
+          "definition": "something you do that is not correct",
+          "meaning_ko": "실수",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "moment",
+          "definition": "a very short time",
+          "meaning_ko": "순간",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "lesson",
+          "definition": "a time when a teacher teaches you something",
+          "meaning_ko": "수업, 교훈",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "second",
+          "definition": "a very short part of a minute",
+          "meaning_ko": "초",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "yesterday",
+          "definition": "the day before today",
+          "meaning_ko": "어제",
+          "pos": "부사",
+          "hint": "y"
+        },
+        {
+          "lemma": "ago",
+          "definition": "before now; in the past",
+          "meaning_ko": "~전에",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "almost",
+          "definition": "not completely but very close",
+          "meaning_ko": "거의",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "last",
+          "definition": "coming at the end; the one before now",
+          "meaning_ko": "마지막의, 지난",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "right",
+          "definition": "correct; with no mistakes",
+          "meaning_ko": "옳은, 올바른",
+          "pos": "형용사",
+          "hint": "r"
+        },
+        {
+          "lemma": "wrong",
+          "definition": "not correct; not right",
+          "meaning_ko": "잘못된, 틀린",
+          "pos": "형용사",
+          "hint": "w"
+        }
+      ]
+    },
+    {
+      "id": "L2-U01-S2",
+      "level": 2,
+      "unit": 1,
+      "stage": 2,
+      "theme": "실수 & 감정",
+      "words": [
+        {
+          "lemma": "embarrassed",
+          "definition": "feeling bad or shy because of something you did",
+          "meaning_ko": "창피한, 당황한",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "confused",
+          "definition": "not able to understand or think clearly",
+          "meaning_ko": "혼란스러운",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "shocked",
+          "definition": "very surprised, often in a bad way",
+          "meaning_ko": "충격받은",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "nervous",
+          "definition": "feeling worried or scared about what will happen",
+          "meaning_ko": "긴장한",
+          "pos": "형용사",
+          "hint": "n"
+        },
+        {
+          "lemma": "terrible",
+          "definition": "very bad",
+          "meaning_ko": "끔찍한",
+          "pos": "형용사",
+          "hint": "t"
+        },
+        {
+          "lemma": "broken",
+          "definition": "damaged or not working",
+          "meaning_ko": "부러진, 고장난",
+          "pos": "형용사",
+          "hint": "b"
+        },
+        {
+          "lemma": "silent",
+          "definition": "making no sound at all; completely quiet",
+          "meaning_ko": "조용한, 침묵하는",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "spill",
+          "definition": "to make a liquid fall out by accident",
+          "meaning_ko": "쏟다, 엎지르다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "slip",
+          "definition": "to slide and lose your balance",
+          "meaning_ko": "미끄러지다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "clean",
+          "definition": "to make something not dirty",
+          "meaning_ko": "청소하다",
+          "pos": "동사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L2-U01-S3",
+      "level": 2,
+      "unit": 1,
+      "stage": 3,
+      "theme": "실수 & 감정",
+      "words": [
+        {
+          "lemma": "drop",
+          "definition": "to let something fall from your hand",
+          "meaning_ko": "떨어뜨리다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "rip",
+          "definition": "to pull something apart; to tear",
+          "meaning_ko": "찢다, 찢어지다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "laugh",
+          "definition": "to make sounds because something is funny",
+          "meaning_ko": "웃다",
+          "pos": "동사",
+          "hint": "l"
+        },
+        {
+          "lemma": "happen",
+          "definition": "to take place; to come to be",
+          "meaning_ko": "일어나다, 발생하다 ",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "disappear",
+          "definition": "to go away so no one can see it",
+          "meaning_ko": "사라지다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "hide",
+          "definition": "to go where no one can find you (past form: hid)",
+          "meaning_ko": "숨다 (과거형: hid)",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "fall",
+          "definition": "to go down to the ground suddenly (past form: fell)",
+          "meaning_ko": "넘어지다, 떨어지다 (과거형: fell)",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "freeze",
+          "definition": "to become hard like ice because of cold (past form: froze)",
+          "meaning_ko": "얼어붙다, 멈추다 (과거형: froze)",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "everybody",
+          "definition": "every person; all people",
+          "meaning_ko": "모든 사람, 모두",
+          "pos": "대명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "everything",
+          "definition": "all things; each thing",
+          "meaning_ko": "모든 것, 모두",
+          "pos": "대명사",
+          "hint": "e"
+        }
+      ]
+    },
+    {
+      "id": "L2-U02-S1",
+      "level": 2,
+      "unit": 2,
+      "stage": 1,
+      "theme": "행사 & 공연",
+      "words": [
+        {
+          "lemma": "competition",
+          "definition": "a game or event where people try to win",
+          "meaning_ko": "대회, 경쟁",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "performance",
+          "definition": "a show where people act, sing, or dance for others",
+          "meaning_ko": "공연",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "audience",
+          "definition": "the people who watch or listen to a show",
+          "meaning_ko": "관객, 청중",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "stage",
+          "definition": "the high part in a room where people perform",
+          "meaning_ko": "무대",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "prize",
+          "definition": "something you get when you win",
+          "meaning_ko": "상",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "experience",
+          "definition": "something that happens to you and you learn from",
+          "meaning_ko": "경험",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "event",
+          "definition": "something special that people plan and do together",
+          "meaning_ko": "행사, 종목",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "trip",
+          "definition": "a time when you go to another place and come back",
+          "meaning_ko": "여행",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "magic",
+          "definition": "tricks that make strange things seem to happen",
+          "meaning_ko": "마술",
+          "pos": "명사",
+          "hint": "m"
+        }
+      ]
+    },
+    {
+      "id": "L2-U02-S2",
+      "level": 2,
+      "unit": 2,
+      "stage": 2,
+      "theme": "행사 & 공연",
+      "words": [
+        {
+          "lemma": "light",
+          "definition": "something that makes a place bright so you can see",
+          "meaning_ko": "조명, 전등",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "actor",
+          "definition": "a person who acts in a show or movie",
+          "meaning_ko": "배우",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "perform",
+          "definition": "to do something in front of people, like sing or dance",
+          "meaning_ko": "공연하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "cheer",
+          "definition": "to shout or clap to show you are happy for someone",
+          "meaning_ko": "응원하다, 환호하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "clap",
+          "definition": "to hit your hands together to make a sound",
+          "meaning_ko": "박수치다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "expect",
+          "definition": "to think that something will happen",
+          "meaning_ko": "기대하다, 예상하다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "amazing",
+          "definition": "so good or great that it surprises you",
+          "meaning_ko": "놀라운",
+          "pos": "형용사",
+          "hint": "a"
+        },
+        {
+          "lemma": "wonderful",
+          "definition": "very good; making you feel happy",
+          "meaning_ko": "멋진",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "disappointed",
+          "definition": "feeling sad because something was not as good as you hoped",
+          "meaning_ko": "실망한",
+          "pos": "형용사",
+          "hint": "d"
+        }
+      ]
+    },
+    {
+      "id": "L2-U02-S3",
+      "level": 2,
+      "unit": 2,
+      "stage": 3,
+      "theme": "행사 & 공연",
+      "words": [
+        {
+          "lemma": "surprised",
+          "definition": "feeling that you did not expect something to happen",
+          "meaning_ko": "놀란",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bored",
+          "definition": "feeling tired because something is not interesting",
+          "meaning_ko": "지루해하는",
+          "pos": "형용사",
+          "hint": "b"
+        },
+        {
+          "lemma": "crowded",
+          "definition": "full of too many people",
+          "meaning_ko": "붐비는",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "proud",
+          "definition": "feeling very happy about something good you or others did",
+          "meaning_ko": "자랑스러운",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "lucky",
+          "definition": "having good things happen to you by chance",
+          "meaning_ko": "운이 좋은",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "enough",
+          "definition": "as much or as many as you need",
+          "meaning_ko": "충분한",
+          "pos": "형용사",
+          "hint": "e"
+        },
+        {
+          "lemma": "loudly",
+          "definition": "in a way that makes a lot of sound",
+          "meaning_ko": "크게, 시끄럽게",
+          "pos": "부사",
+          "hint": "l"
+        }
+      ]
+    },
+    {
+      "id": "L2-U03-S1",
+      "level": 2,
+      "unit": 3,
+      "stage": 1,
+      "theme": "직업 & 미래 목표",
+      "words": [
+        {
+          "lemma": "job",
+          "definition": "the work that a person does to get money",
+          "meaning_ko": "직업, 일",
+          "pos": "명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "future",
+          "definition": "the time that has not come yet",
+          "meaning_ko": "미래",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "goal",
+          "definition": "something you want to do or get in the future",
+          "meaning_ko": "목표",
+          "pos": "명사",
+          "hint": "g"
+        },
+        {
+          "lemma": "interest",
+          "definition": "a feeling of wanting to know more about something",
+          "meaning_ko": "관심, 흥미",
+          "pos": "명사",
+          "hint": "i"
+        },
+        {
+          "lemma": "effort",
+          "definition": "the hard work you do to reach a goal",
+          "meaning_ko": "노력",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "life",
+          "definition": "the time from when you are born until you die",
+          "meaning_ko": "삶, 생명",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "world",
+          "definition": "the earth and all the people and places on it",
+          "meaning_ko": "세계",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "university",
+          "definition": "a school you go to after high school to study more",
+          "meaning_ko": "대학교",
+          "pos": "명사",
+          "hint": "u"
+        },
+        {
+          "lemma": "coding",
+          "definition": "writing instructions for a computer to follow",
+          "meaning_ko": "코딩",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "singer",
+          "definition": "a person who sings songs",
+          "meaning_ko": "가수",
+          "pos": "명사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U03-S2",
+      "level": 2,
+      "unit": 3,
+      "stage": 2,
+      "theme": "직업 & 미래 목표",
+      "words": [
+        {
+          "lemma": "teacher",
+          "definition": "a person whose job is to help others learn",
+          "meaning_ko": "선생님",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "nurse",
+          "definition": "a person who takes care of sick people in a hospital",
+          "meaning_ko": "간호사",
+          "pos": "명사",
+          "hint": "n"
+        },
+        {
+          "lemma": "player",
+          "definition": "a person who plays a sport or game",
+          "meaning_ko": "선수",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "pianist",
+          "definition": "a person who plays the piano",
+          "meaning_ko": "피아노 연주자",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "designer",
+          "definition": "a person who plans how things will look",
+          "meaning_ko": "디자이너",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "engineer",
+          "definition": "a person who uses math and science to build or make things",
+          "meaning_ko": "엔지니어",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "chef",
+          "definition": "a person who cooks food as a job, usually in a restaurant",
+          "meaning_ko": "요리사",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "pilot",
+          "definition": "a person who flies an airplane",
+          "meaning_ko": "조종사",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "writer",
+          "definition": "a person who writes books or stories",
+          "meaning_ko": "작가",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "scientist",
+          "definition": "a person who studies how things in the world work",
+          "meaning_ko": "과학자",
+          "pos": "명사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U03-S3",
+      "level": 2,
+      "unit": 3,
+      "stage": 3,
+      "theme": "직업 & 미래 목표",
+      "words": [
+        {
+          "lemma": "businessman",
+          "definition": "a person who runs or works in a business",
+          "meaning_ko": "사업가",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "child",
+          "definition": "a young person; a boy or girl",
+          "meaning_ko": "아이",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "become",
+          "definition": "to start to be something new",
+          "meaning_ko": "되다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "reach",
+          "definition": "to get to a place or level after trying",
+          "meaning_ko": "~에 이르다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "save",
+          "definition": "to help someone get out of danger",
+          "meaning_ko": "구하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "change",
+          "definition": "to become different or to make something different",
+          "meaning_ko": "바꾸다, 변하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "successful",
+          "definition": "doing well; reaching your goal",
+          "meaning_ko": "성공적인",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "famous",
+          "definition": "known by many people",
+          "meaning_ko": "유명한",
+          "pos": "형용사",
+          "hint": "f"
+        },
+        {
+          "lemma": "professional",
+          "definition": "doing something very well as a job, not just for fun",
+          "meaning_ko": "전문적인",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "because",
+          "definition": "used to give the reason for something",
+          "meaning_ko": "왜냐하면",
+          "pos": "종속 접속사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L2-U04-S1",
+      "level": 2,
+      "unit": 4,
+      "stage": 1,
+      "theme": "장소 & 길 찾기",
+      "words": [
+        {
+          "lemma": "block",
+          "definition": "the area between streets in a town",
+          "meaning_ko": "블록, 구역",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "corner",
+          "definition": "the place where two streets or walls meet",
+          "meaning_ko": "모퉁이",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "street",
+          "definition": "a road in a town with buildings on each side",
+          "meaning_ko": "거리, 길",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "direction",
+          "definition": "the way you go to get to a place",
+          "meaning_ko": "방향, 길 안내",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "area",
+          "definition": "a part of a place or city",
+          "meaning_ko": "지역",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "map",
+          "definition": "a picture that shows where places are",
+          "meaning_ko": "지도",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "store",
+          "definition": "a place where you go to buy things",
+          "meaning_ko": "가게",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bakery",
+          "definition": "a store that makes and sells bread and cakes",
+          "meaning_ko": "빵집",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "bank",
+          "definition": "a place where people keep their money safe",
+          "meaning_ko": "은행",
+          "pos": "명사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L2-U04-S2",
+      "level": 2,
+      "unit": 4,
+      "stage": 2,
+      "theme": "장소 & 길 찾기",
+      "words": [
+        {
+          "lemma": "museum",
+          "definition": "a building where you can see old or interesting things",
+          "meaning_ko": "박물관",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "supermarket",
+          "definition": "a big store that sells many kinds of food and things",
+          "meaning_ko": "슈퍼마켓",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "bookstore",
+          "definition": "a store that sells books",
+          "meaning_ko": "서점",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "restaurant",
+          "definition": "a place where you pay to eat a meal",
+          "meaning_ko": "식당",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "playground",
+          "definition": "a place outside where children go to play",
+          "meaning_ko": "놀이터",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "neighborhood",
+          "definition": "the area near your home and the people who live there",
+          "meaning_ko": "이웃",
+          "pos": "명사",
+          "hint": "n"
+        },
+        {
+          "lemma": "near",
+          "definition": "close to; not far from",
+          "meaning_ko": "~근처에",
+          "pos": "전치사",
+          "hint": "n"
+        },
+        {
+          "lemma": "between",
+          "definition": "in the space that has something on each side",
+          "meaning_ko": "~사이에",
+          "pos": "전치사",
+          "hint": "b"
+        },
+        {
+          "lemma": "behind",
+          "definition": "at the back of something",
+          "meaning_ko": "~의 뒤에",
+          "pos": "전치사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L2-U04-S3",
+      "level": 2,
+      "unit": 4,
+      "stage": 3,
+      "theme": "장소 & 길 찾기",
+      "words": [
+        {
+          "lemma": "how",
+          "definition": "in what way; used to ask about the way to do something",
+          "meaning_ko": "어떻게",
+          "pos": "부사",
+          "hint": "h"
+        },
+        {
+          "lemma": "straight",
+          "definition": "going forward without turning",
+          "meaning_ko": "곧장, 직진으로",
+          "pos": "부사",
+          "hint": "s"
+        },
+        {
+          "lemma": "left",
+          "definition": "toward the side where your heart is",
+          "meaning_ko": "왼쪽으로",
+          "pos": "부사",
+          "hint": "l"
+        },
+        {
+          "lemma": "right",
+          "definition": "toward the side that is not left",
+          "meaning_ko": "오른쪽으로",
+          "pos": "부사",
+          "hint": "r"
+        },
+        {
+          "lemma": "far",
+          "definition": "a long way away; not close",
+          "meaning_ko": "먼",
+          "pos": "형용사",
+          "hint": "f"
+        },
+        {
+          "lemma": "cross",
+          "definition": "to go from one side to the other side",
+          "meaning_ko": "건너다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "past",
+          "definition": "going by something and moving ahead of it",
+          "meaning_ko": "~을 지나서",
+          "pos": "전치사",
+          "hint": "p"
+        }
+      ]
+    },
+    {
+      "id": "L2-U05-S1",
+      "level": 2,
+      "unit": 5,
+      "stage": 1,
+      "theme": "스포츠 & 경쟁",
+      "words": [
+        {
+          "lemma": "race",
+          "definition": "a game where people try to be the fastest",
+          "meaning_ko": "경주, 달리기",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "relay",
+          "definition": "a race where team members take turns running",
+          "meaning_ko": "릴레이",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "dodgeball",
+          "definition": "a game where you throw a ball and try to hit others",
+          "meaning_ko": "피구",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "tug-of-war",
+          "definition": "a game where two teams pull a rope to win",
+          "meaning_ko": "줄다리기",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "point",
+          "definition": "a number you get for doing well in a game",
+          "meaning_ko": "점, 점수",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "winner",
+          "definition": "the person or team that wins",
+          "meaning_ko": "우승자",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "loser",
+          "definition": "the person or team that does not win",
+          "meaning_ko": "패자",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "runner",
+          "definition": "a person who runs, often in a race",
+          "meaning_ko": "달리기 선수",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "result",
+          "definition": "what happens at the end; how something turns out",
+          "meaning_ko": "결과",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "cheering",
+          "definition": "shouting and clapping to support someone",
+          "meaning_ko": "응원, 환호",
+          "pos": "명사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L2-U05-S2",
+      "level": 2,
+      "unit": 5,
+      "stage": 2,
+      "theme": "스포츠 & 경쟁",
+      "words": [
+        {
+          "lemma": "quick",
+          "definition": "able to move or do things fast",
+          "meaning_ko": "빠른",
+          "pos": "형용사",
+          "hint": "q"
+        },
+        {
+          "lemma": "slow",
+          "definition": "not fast; taking a long time",
+          "meaning_ko": "느린",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "weak",
+          "definition": "not having much power or strength",
+          "meaning_ko": "약한",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "young",
+          "definition": "not old; in the early part of life",
+          "meaning_ko": "어린",
+          "pos": "형용사",
+          "hint": "y"
+        },
+        {
+          "lemma": "loud",
+          "definition": "making a lot of noise",
+          "meaning_ko": "시끄러운, 큰 소리의",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "worse",
+          "definition": "more bad than something else",
+          "meaning_ko": "더 나쁜",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "worst",
+          "definition": "the most bad of all",
+          "meaning_ko": "가장 나쁜",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "final",
+          "definition": "coming at the very end; last",
+          "meaning_ko": "마지막의, 결승의",
+          "pos": "형용사",
+          "hint": "f"
+        },
+        {
+          "lemma": "whole",
+          "definition": "all of something; complete",
+          "meaning_ko": "전체의",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "both",
+          "definition": "the two; one and the other",
+          "meaning_ko": "둘 다",
+          "pos": "한정사/관사",
+          "hint": "b"
+        }
+      ]
+    },
+    {
+      "id": "L2-U05-S3",
+      "level": 2,
+      "unit": 5,
+      "stage": 3,
+      "theme": "스포츠 & 경쟁",
+      "words": [
+        {
+          "lemma": "each",
+          "definition": "every one of two or more, taken one by one",
+          "meaning_ko": "각각의",
+          "pos": "한정사/관사",
+          "hint": "e"
+        },
+        {
+          "lemma": "other",
+          "definition": "not the same; different from this one",
+          "meaning_ko": "다른",
+          "pos": "한정사/관사",
+          "hint": "o"
+        },
+        {
+          "lemma": "score",
+          "definition": "the number of points in a game",
+          "meaning_ko": "득점하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "compete",
+          "definition": "to try to win against other people",
+          "meaning_ko": "경쟁하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "catch",
+          "definition": "to get and hold something that is moving through the air",
+          "meaning_ko": "잡다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "more",
+          "definition": "to a greater amount",
+          "meaning_ko": "더",
+          "pos": "부사",
+          "hint": "m"
+        },
+        {
+          "lemma": "most",
+          "definition": "to the greatest amount",
+          "meaning_ko": "가장",
+          "pos": "부사",
+          "hint": "m"
+        },
+        {
+          "lemma": "against",
+          "definition": "on the other side in a game or fight",
+          "meaning_ko": "~에 대항하여",
+          "pos": "전치사",
+          "hint": "a"
+        },
+        {
+          "lemma": "than",
+          "definition": "used to compare two things",
+          "meaning_ko": "~보다",
+          "pos": "전치사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L2-U06-S1",
+      "level": 2,
+      "unit": 6,
+      "stage": 1,
+      "theme": "아르바이트 & 계절",
+      "words": [
+        {
+          "lemma": "part-time",
+          "definition": "working only some hours of the day or week",
+          "meaning_ko": "시간제의, 파트타임의",
+          "pos": "형용사",
+          "hint": "p"
+        },
+        {
+          "lemma": "tiring",
+          "definition": "making you feel very tired",
+          "meaning_ko": "피곤하게 하는",
+          "pos": "형용사",
+          "hint": "t"
+        },
+        {
+          "lemma": "useful",
+          "definition": "helping you do something; good to have or use",
+          "meaning_ko": "유용한",
+          "pos": "형용사",
+          "hint": "u"
+        },
+        {
+          "lemma": "own",
+          "definition": "belonging to you and no one else",
+          "meaning_ko": "자신의",
+          "pos": "형용사",
+          "hint": "o"
+        },
+        {
+          "lemma": "business",
+          "definition": "the work of buying and selling things to make money",
+          "meaning_ko": "사업, 장사",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "boss",
+          "definition": "the person in charge who tells others what to do at work",
+          "meaning_ko": "상사, 사장",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "worker",
+          "definition": "a person who does a job",
+          "meaning_ko": "직원, 일하는 사람",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "customer",
+          "definition": "a person who buys things from a store or business",
+          "meaning_ko": "손님, 고객",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "tip",
+          "definition": "extra money you give for good service; useful advice",
+          "meaning_ko": "봉사료, 조언",
+          "pos": "명사",
+          "hint": "t"
+        }
+      ]
+    },
+    {
+      "id": "L2-U06-S2",
+      "level": 2,
+      "unit": 6,
+      "stage": 2,
+      "theme": "아르바이트 & 계절",
+      "words": [
+        {
+          "lemma": "semester",
+          "definition": "half of a school year",
+          "meaning_ko": "학기",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "balance",
+          "definition": "having the right amount of two or more things",
+          "meaning_ko": "균형",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "summer",
+          "definition": "the hottest time of the year",
+          "meaning_ko": "여름",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "winter",
+          "definition": "the coldest time of the year",
+          "meaning_ko": "겨울",
+          "pos": "명사",
+          "hint": "w"
+        },
+        {
+          "lemma": "break",
+          "definition": "a time when you stop working or studying to rest",
+          "meaning_ko": "휴식",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "end",
+          "definition": "the last part of something",
+          "meaning_ko": "끝",
+          "pos": "명사",
+          "hint": "e"
+        },
+        {
+          "lemma": "earn",
+          "definition": "to get money by working",
+          "meaning_ko": "벌다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "apply",
+          "definition": "to ask for a job or a place in a program",
+          "meaning_ko": "지원하다",
+          "pos": "동사",
+          "hint": "a"
+        },
+        {
+          "lemma": "hire",
+          "definition": "to give someone a job",
+          "meaning_ko": "고용하다",
+          "pos": "동사",
+          "hint": "h"
+        }
+      ]
+    },
+    {
+      "id": "L2-U06-S3",
+      "level": 2,
+      "unit": 6,
+      "stage": 3,
+      "theme": "아르바이트 & 계절",
+      "words": [
+        {
+          "lemma": "quit",
+          "definition": "to stop doing a job or activity",
+          "meaning_ko": "그만두다",
+          "pos": "동사",
+          "hint": "q"
+        },
+        {
+          "lemma": "focus",
+          "definition": "to give all your attention to one thing",
+          "meaning_ko": "집중하다",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "serve",
+          "definition": "to bring food or drinks to someone",
+          "meaning_ko": "서빙하다, 대접하다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "manage",
+          "definition": "to be in charge of a group or business",
+          "meaning_ko": "관리하다",
+          "pos": "동사",
+          "hint": "m"
+        },
+        {
+          "lemma": "easily",
+          "definition": "without trouble; in a simple way",
+          "meaning_ko": "쉽게",
+          "pos": "부사",
+          "hint": "e"
+        },
+        {
+          "lemma": "about",
+          "definition": "close to a number but not exactly",
+          "meaning_ko": "약, ~쯤",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "month",
+          "definition": "one of the twelve parts of a year",
+          "meaning_ko": "달",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "skill",
+          "definition": "the ability to do something well",
+          "meaning_ko": "기술, 능력",
+          "pos": "명사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U07-S1",
+      "level": 2,
+      "unit": 7,
+      "stage": 1,
+      "theme": "날씨 & 계절",
+      "words": [
+        {
+          "lemma": "forecast",
+          "definition": "a report that tells what the weather will be like",
+          "meaning_ko": "일기예보",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "temperature",
+          "definition": "how hot or cold something is",
+          "meaning_ko": "온도, 기온",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "degree",
+          "definition": "a unit for measuring temperature",
+          "meaning_ko": "도 (온도 단위)",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "spring",
+          "definition": "the time of year between winter and summer when plants grow",
+          "meaning_ko": "봄",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "fall",
+          "definition": "the time of year between summer and winter when leaves change color",
+          "meaning_ko": "가을",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "storm",
+          "definition": "very bad weather with strong wind and heavy rain",
+          "meaning_ko": "폭풍",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "sunscreen",
+          "definition": "cream you put on your skin to protect it from the sun",
+          "meaning_ko": "자외선 차단제",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "swimsuit",
+          "definition": "clothes you wear when you swim",
+          "meaning_ko": "수영복",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "heater",
+          "definition": "a machine that makes a room warm",
+          "meaning_ko": "히터, 난방기",
+          "pos": "명사",
+          "hint": "h"
+        }
+      ]
+    },
+    {
+      "id": "L2-U07-S2",
+      "level": 2,
+      "unit": 7,
+      "stage": 2,
+      "theme": "날씨 & 계절",
+      "words": [
+        {
+          "lemma": "snowman",
+          "definition": "a figure made of snow that looks like a person",
+          "meaning_ko": "눈사람",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "sandcastle",
+          "definition": "a small building made of sand, usually at a beach",
+          "meaning_ko": "모래성",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "leaf",
+          "definition": "the flat green part of a plant or tree",
+          "meaning_ko": "나뭇잎",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "cloud",
+          "definition": "a white or gray thing in the sky that is made of water",
+          "meaning_ko": "구름",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "hiking",
+          "definition": "walking for a long time in the mountains or in nature",
+          "meaning_ko": "하이킹, 등산",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "rain",
+          "definition": "water that falls from clouds in the sky",
+          "meaning_ko": "비 / 비가 오다",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "snow",
+          "definition": "soft white pieces of ice that fall from the sky",
+          "meaning_ko": "눈 / 눈이 오다",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "humid",
+          "definition": "having a lot of water in the air; making you feel sticky",
+          "meaning_ko": "습한",
+          "pos": "형용사",
+          "hint": "h"
+        },
+        {
+          "lemma": "cool",
+          "definition": "a little cold in a nice way",
+          "meaning_ko": "시원한, 선선한",
+          "pos": "형용사",
+          "hint": "c"
+        }
+      ]
+    },
+    {
+      "id": "L2-U07-S3",
+      "level": 2,
+      "unit": 7,
+      "stage": 3,
+      "theme": "날씨 & 계절",
+      "words": [
+        {
+          "lemma": "shine",
+          "definition": "to give off bright light",
+          "meaning_ko": "빛나다, 비치다",
+          "pos": "동사",
+          "hint": "s"
+        },
+        {
+          "lemma": "melt",
+          "definition": "to change from ice or snow into water",
+          "meaning_ko": "녹다",
+          "pos": "동사",
+          "hint": "m"
+        },
+        {
+          "lemma": "bloom",
+          "definition": "to open up and show flowers",
+          "meaning_ko": "(꽃이) 피다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "grab",
+          "definition": "to take and hold something quickly",
+          "meaning_ko": "잡다, 집다",
+          "pos": "동사",
+          "hint": "g"
+        },
+        {
+          "lemma": "last",
+          "definition": "to go on for a certain amount of time",
+          "meaning_ko": "지속되다",
+          "pos": "동사",
+          "hint": "l"
+        },
+        {
+          "lemma": "build",
+          "definition": "to make something by putting parts together",
+          "meaning_ko": "짓다, 만들다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "soon",
+          "definition": "in a short time from now",
+          "meaning_ko": "곧",
+          "pos": "부사",
+          "hint": "s"
+        },
+        {
+          "lemma": "long",
+          "definition": "for a great amount of time",
+          "meaning_ko": "오래, 오랫동안",
+          "pos": "부사",
+          "hint": "l"
+        },
+        {
+          "lemma": "until",
+          "definition": "up to a certain time",
+          "meaning_ko": "~까지",
+          "pos": "종속 접속사",
+          "hint": "u"
+        }
+      ]
+    },
+    {
+      "id": "L2-U08-S1",
+      "level": 2,
+      "unit": 8,
+      "stage": 1,
+      "theme": "건강 & 질병",
+      "words": [
+        {
+          "lemma": "cold",
+          "definition": "a common sickness that makes you cough and sneeze",
+          "meaning_ko": "감기",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "fever",
+          "definition": "when your body gets very hot because you are sick",
+          "meaning_ko": "열",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "headache",
+          "definition": "a pain in your head",
+          "meaning_ko": "두통",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "toothache",
+          "definition": "a pain in your tooth",
+          "meaning_ko": "치통",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "throat",
+          "definition": "the inside part of your neck where food goes down",
+          "meaning_ko": "목구멍",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "stomach",
+          "definition": "the part inside your body where food goes after you eat",
+          "meaning_ko": "위, 배, 속",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "medicine",
+          "definition": "something you take to feel better when you are sick",
+          "meaning_ko": "약",
+          "pos": "명사",
+          "hint": "m"
+        }
+      ]
+    },
+    {
+      "id": "L2-U08-S2",
+      "level": 2,
+      "unit": 8,
+      "stage": 2,
+      "theme": "건강 & 질병",
+      "words": [
+        {
+          "lemma": "rest",
+          "definition": "a time when you stop and let your body relax",
+          "meaning_ko": "휴식",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "pill",
+          "definition": "a small piece of medicine you swallow",
+          "meaning_ko": "알약",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "shot",
+          "definition": "when a doctor uses a needle to put medicine into your body",
+          "meaning_ko": "주사",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "mask",
+          "definition": "a cover you wear over your nose and mouth",
+          "meaning_ko": "마스크",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "doctor",
+          "definition": "a person whose job is to help sick people get better",
+          "meaning_ko": "의사",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "dentist",
+          "definition": "a doctor who takes care of your teeth",
+          "meaning_ko": "치과의사",
+          "pos": "명사",
+          "hint": "d"
+        },
+        {
+          "lemma": "hospital",
+          "definition": "a big place where doctors and nurses help sick people",
+          "meaning_ko": "병원",
+          "pos": "명사",
+          "hint": "h"
+        }
+      ]
+    },
+    {
+      "id": "L2-U08-S3",
+      "level": 2,
+      "unit": 8,
+      "stage": 3,
+      "theme": "건강 & 질병",
+      "words": [
+        {
+          "lemma": "hurt",
+          "definition": "to feel pain or to make someone feel pain",
+          "meaning_ko": "아프다, 다치게 하다",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "cough",
+          "definition": "to push air out of your throat with a loud sound",
+          "meaning_ko": "기침하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "touch",
+          "definition": "to put your hand on something",
+          "meaning_ko": "만지다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "push",
+          "definition": "to press; to make yourself work too hard",
+          "meaning_ko": "밀다, 무리하다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "remember",
+          "definition": "to keep something in your mind and not forget it",
+          "meaning_ko": "기억하다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "anymore",
+          "definition": "from now on; used with \"not\" to say something has stopped",
+          "meaning_ko": "더 이상",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "healthy",
+          "definition": "having a strong body that is not sick",
+          "meaning_ko": "건강한",
+          "pos": "형용사",
+          "hint": "h"
+        }
+      ]
+    },
+    {
+      "id": "L2-U09-S1",
+      "level": 2,
+      "unit": 9,
+      "stage": 1,
+      "theme": "요리 & 재료",
+      "words": [
+        {
+          "lemma": "sugar",
+          "definition": "a sweet white or brown thing you add to food or drinks",
+          "meaning_ko": "설탕",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "salt",
+          "definition": "a white thing from the sea that you add to food for taste",
+          "meaning_ko": "소금",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "pepper",
+          "definition": "a dark powder that makes food taste a little hot",
+          "meaning_ko": "후추",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "butter",
+          "definition": "a soft yellow food made from milk that you put on bread",
+          "meaning_ko": "버터",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "oil",
+          "definition": "a smooth liquid used for cooking food",
+          "meaning_ko": "기름",
+          "pos": "명사",
+          "hint": "o"
+        },
+        {
+          "lemma": "cheese",
+          "definition": "a yellow or white food made from milk",
+          "meaning_ko": "치즈",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "meat",
+          "definition": "the part of an animal that people cook and eat",
+          "meaning_ko": "고기",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "potato",
+          "definition": "a round vegetable that grows under the ground",
+          "meaning_ko": "감자",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "tomato",
+          "definition": "a soft red fruit used in cooking and salads",
+          "meaning_ko": "토마토",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "onion",
+          "definition": "a round vegetable with a strong smell that can make you cry",
+          "meaning_ko": "양파",
+          "pos": "명사",
+          "hint": "o"
+        }
+      ]
+    },
+    {
+      "id": "L2-U09-S2",
+      "level": 2,
+      "unit": 9,
+      "stage": 2,
+      "theme": "요리 & 재료",
+      "words": [
+        {
+          "lemma": "pan",
+          "definition": "a flat metal dish used for cooking food over heat",
+          "meaning_ko": "팬, 프라이팬",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "pot",
+          "definition": "a deep round dish used for cooking food in liquid",
+          "meaning_ko": "냄비",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "stove",
+          "definition": "the part of a kitchen where you cook with heat",
+          "meaning_ko": "가스레인지, 스토브",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "slice",
+          "definition": "a thin flat piece cut from something",
+          "meaning_ko": "(얇게 썬) 조각",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "piece",
+          "definition": "a part of something that is cut or broken off",
+          "meaning_ko": "조각",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "bottle",
+          "definition": "a tall container for liquids, usually made of glass or plastic",
+          "meaning_ko": "병",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "half",
+          "definition": "one of two equal parts of something",
+          "meaning_ko": "절반 / 절반의",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "cut",
+          "definition": "to use a knife to divide something into parts",
+          "meaning_ko": "자르다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "mix",
+          "definition": "to put different things together and stir them",
+          "meaning_ko": "섞다",
+          "pos": "동사",
+          "hint": "m"
+        },
+        {
+          "lemma": "pour",
+          "definition": "to make a liquid flow from one place to another",
+          "meaning_ko": "붓다",
+          "pos": "동사",
+          "hint": "p"
+        }
+      ]
+    },
+    {
+      "id": "L2-U09-S3",
+      "level": 2,
+      "unit": 9,
+      "stage": 3,
+      "theme": "요리 & 재료",
+      "words": [
+        {
+          "lemma": "add",
+          "definition": "to put something more into what you already have",
+          "meaning_ko": "더하다, 추가하다",
+          "pos": "동사",
+          "hint": "a"
+        },
+        {
+          "lemma": "fry",
+          "definition": "to cook food in hot oil in a pan",
+          "meaning_ko": "볶다, 튀기다",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "heat",
+          "definition": "to make something warm or hot",
+          "meaning_ko": "데우다, 가열하다",
+          "pos": "동사",
+          "hint": "h"
+        },
+        {
+          "lemma": "boil",
+          "definition": "to heat water or liquid until bubbles come up",
+          "meaning_ko": "끓이다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "some",
+          "definition": "a small amount; a few",
+          "meaning_ko": "조금, 몇 개",
+          "pos": "대명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "any",
+          "definition": "used with \"not\" to mean zero or none",
+          "meaning_ko": "하나도 (없다)",
+          "pos": "대명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "another",
+          "definition": "one more of the same kind",
+          "meaning_ko": "또 하나(의), 더",
+          "pos": "대명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "then",
+          "definition": "after that; next",
+          "meaning_ko": "그다음에",
+          "pos": "부사",
+          "hint": "t"
+        },
+        {
+          "lemma": "finally",
+          "definition": "at the end; after everything else",
+          "meaning_ko": "마지막으로",
+          "pos": "부사",
+          "hint": "f"
+        }
+      ]
+    },
+    {
+      "id": "L2-U10-S1",
+      "level": 2,
+      "unit": 10,
+      "stage": 1,
+      "theme": "SNS & 온라인 안전",
+      "words": [
+        {
+          "lemma": "follower",
+          "definition": "a person who reads and watches what you share online",
+          "meaning_ko": "팔로워",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "comment",
+          "definition": "a short message someone writes about a post online",
+          "meaning_ko": "댓글",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "post",
+          "definition": "a message, photo, or video you share online",
+          "meaning_ko": "게시물",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "protect",
+          "definition": "to keep someone or something safe from danger",
+          "meaning_ko": "보호하다, 지키다",
+          "pos": "동사",
+          "hint": "p"
+        },
+        {
+          "lemma": "password",
+          "definition": "a secret word you use to open your account",
+          "meaning_ko": "비밀번호",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "stranger",
+          "definition": "a person you do not know",
+          "meaning_ko": "낯선 사람",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "type",
+          "definition": "to write words by pressing keys on a keyboard",
+          "meaning_ko": "타이핑하다, 입력하다",
+          "pos": "동사",
+          "hint": "t"
+        },
+        {
+          "lemma": "reply",
+          "definition": "to write or say something back to someone",
+          "meaning_ko": "답장하다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "click",
+          "definition": "to press a button on a mouse or a screen",
+          "meaning_ko": "클릭하다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "search",
+          "definition": "to look for something you want to find",
+          "meaning_ko": "검색하다",
+          "pos": "동사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U10-S2",
+      "level": 2,
+      "unit": 10,
+      "stage": 2,
+      "theme": "SNS & 온라인 안전",
+      "words": [
+        {
+          "lemma": "believe",
+          "definition": "to think that something is true",
+          "meaning_ko": "믿다",
+          "pos": "동사",
+          "hint": "b"
+        },
+        {
+          "lemma": "explain",
+          "definition": "to tell someone about something so they can understand it",
+          "meaning_ko": "설명하다",
+          "pos": "동사",
+          "hint": "e"
+        },
+        {
+          "lemma": "understand",
+          "definition": "to know what something means",
+          "meaning_ko": "이해하다",
+          "pos": "동사",
+          "hint": "u"
+        },
+        {
+          "lemma": "grow",
+          "definition": "to become bigger or taller over time",
+          "meaning_ko": "성장하다",
+          "pos": "동사",
+          "hint": "g"
+        },
+        {
+          "lemma": "upload",
+          "definition": "to put a file or photo from your device onto the internet",
+          "meaning_ko": "업로드하다",
+          "pos": "동사",
+          "hint": "u"
+        },
+        {
+          "lemma": "download",
+          "definition": "to save a file from the internet onto your device",
+          "meaning_ko": "다운로드하다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "kindly",
+          "definition": "in a nice and friendly way",
+          "meaning_ko": "친절하게",
+          "pos": "부사",
+          "hint": "k"
+        },
+        {
+          "lemma": "carefully",
+          "definition": "with a lot of attention so you do not make a mistake",
+          "meaning_ko": "주의 깊게",
+          "pos": "부사",
+          "hint": "c"
+        },
+        {
+          "lemma": "quickly",
+          "definition": "in a fast way; with speed",
+          "meaning_ko": "빠르게",
+          "pos": "부사",
+          "hint": "q"
+        },
+        {
+          "lemma": "slowly",
+          "definition": "in a way that is not fast; taking a long time",
+          "meaning_ko": "느리게",
+          "pos": "부사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U10-S3",
+      "level": 2,
+      "unit": 10,
+      "stage": 3,
+      "theme": "SNS & 온라인 안전",
+      "words": [
+        {
+          "lemma": "rudely",
+          "definition": "in a way that is not nice or polite",
+          "meaning_ko": "무례하게",
+          "pos": "부사",
+          "hint": "r"
+        },
+        {
+          "lemma": "clearly",
+          "definition": "in a way that is easy to see or understand",
+          "meaning_ko": "명확하게",
+          "pos": "부사",
+          "hint": "c"
+        },
+        {
+          "lemma": "actually",
+          "definition": "used to say what is really true",
+          "meaning_ko": "사실은",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "confident",
+          "definition": "feeling sure about yourself and what you can do",
+          "meaning_ko": "자신감 있는",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "careful",
+          "definition": "trying hard not to make a mistake or cause harm",
+          "meaning_ko": "조심하는",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "shy",
+          "definition": "feeling nervous about talking to people you do not know",
+          "meaning_ko": "부끄러운, 수줍은",
+          "pos": "형용사",
+          "hint": "s"
+        },
+        {
+          "lemma": "mean",
+          "definition": "not kind; wanting to hurt or upset someone",
+          "meaning_ko": "못된, 심술궂은",
+          "pos": "형용사",
+          "hint": "m"
+        },
+        {
+          "lemma": "real",
+          "definition": "true and not made up; actually existing",
+          "meaning_ko": "진짜의, 실제의",
+          "pos": "형용사",
+          "hint": "r"
+        },
+        {
+          "lemma": "others",
+          "definition": "people who are not you or not in your group",
+          "meaning_ko": "다른 사람들",
+          "pos": "대명사",
+          "hint": "o"
+        }
+      ]
+    },
+    {
+      "id": "L2-U11-S1",
+      "level": 2,
+      "unit": 11,
+      "stage": 1,
+      "theme": "시간, 기억 & 감정",
+      "words": [
+        {
+          "lemma": "present",
+          "definition": "the time that is happening now",
+          "meaning_ko": "현재",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "past",
+          "definition": "the time that has already gone",
+          "meaning_ko": "과거",
+          "pos": "명사",
+          "hint": "p"
+        },
+        {
+          "lemma": "chance",
+          "definition": "a time when you can do something you want",
+          "meaning_ko": "기회",
+          "pos": "명사",
+          "hint": "c"
+        },
+        {
+          "lemma": "letter",
+          "definition": "a message you write on paper and send to someone",
+          "meaning_ko": "편지",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "robot",
+          "definition": "a machine that can move and do things like a person",
+          "meaning_ko": "로봇",
+          "pos": "명사",
+          "hint": "r"
+        },
+        {
+          "lemma": "bracelet",
+          "definition": "a piece of jewelry you wear around your wrist",
+          "meaning_ko": "팔찌",
+          "pos": "명사",
+          "hint": "b"
+        },
+        {
+          "lemma": "toy",
+          "definition": "something children play with for fun",
+          "meaning_ko": "장난감",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "memory",
+          "definition": "something you remember from the past",
+          "meaning_ko": "기억",
+          "pos": "명사",
+          "hint": "m"
+        },
+        {
+          "lemma": "self",
+          "definition": "the kind of person you are; who you really are",
+          "meaning_ko": "자기 자신",
+          "pos": "명사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U11-S2",
+      "level": 2,
+      "unit": 11,
+      "stage": 2,
+      "theme": "시간, 기억 & 감정",
+      "words": [
+        {
+          "lemma": "only",
+          "definition": "with no others; just one",
+          "meaning_ko": "유일한, 단 하나의",
+          "pos": "형용사",
+          "hint": "o"
+        },
+        {
+          "lemma": "curious",
+          "definition": "wanting to know or learn about something",
+          "meaning_ko": "궁금한",
+          "pos": "형용사",
+          "hint": "c"
+        },
+        {
+          "lemma": "glad",
+          "definition": "feeling happy about something",
+          "meaning_ko": "기쁜",
+          "pos": "형용사",
+          "hint": "g"
+        },
+        {
+          "lemma": "grateful",
+          "definition": "feeling thankful for something good",
+          "meaning_ko": "감사하는",
+          "pos": "형용사",
+          "hint": "g"
+        },
+        {
+          "lemma": "lost",
+          "definition": "not able to find; missing",
+          "meaning_ko": "잃어버린",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "fix",
+          "definition": "to make something work again or make it right",
+          "meaning_ko": "고치다, 바로잡다",
+          "pos": "동사",
+          "hint": "f"
+        },
+        {
+          "lemma": "decide",
+          "definition": "to choose what you will do after thinking",
+          "meaning_ko": "결정하다",
+          "pos": "동사",
+          "hint": "d"
+        },
+        {
+          "lemma": "regret",
+          "definition": "to feel sorry about something you did or did not do",
+          "meaning_ko": "후회하다",
+          "pos": "동사",
+          "hint": "r"
+        },
+        {
+          "lemma": "return",
+          "definition": "to come back or go back to a place",
+          "meaning_ko": "돌아오다",
+          "pos": "동사",
+          "hint": "r"
+        }
+      ]
+    },
+    {
+      "id": "L2-U11-S3",
+      "level": 2,
+      "unit": 11,
+      "stage": 3,
+      "theme": "시간, 기억 & 감정",
+      "words": [
+        {
+          "lemma": "wonder",
+          "definition": "to want to know about something",
+          "meaning_ko": "궁금하다, 궁금해하다",
+          "pos": "동사",
+          "hint": "w"
+        },
+        {
+          "lemma": "leave",
+          "definition": "to go away from a place",
+          "meaning_ko": "떠나다, 남기다",
+          "pos": "동사",
+          "hint": "l"
+        },
+        {
+          "lemma": "journey",
+          "definition": "a trip from one place to another",
+          "meaning_ko": "여행, 여정",
+          "pos": "명사",
+          "hint": "j"
+        },
+        {
+          "lemma": "back",
+          "definition": "to the place or time before; in the direction behind you",
+          "meaning_ko": "뒤로, 다시",
+          "pos": "부사",
+          "hint": "b"
+        },
+        {
+          "lemma": "forward",
+          "definition": "toward the front; ahead in time or place",
+          "meaning_ko": "앞으로",
+          "pos": "부사",
+          "hint": "f"
+        },
+        {
+          "lemma": "again",
+          "definition": "one more time",
+          "meaning_ko": "다시",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "something",
+          "definition": "a thing you do not know or do not name",
+          "meaning_ko": "어떤 것, 무엇",
+          "pos": "대명사",
+          "hint": "s"
+        }
+      ]
+    },
+    {
+      "id": "L2-U12-S1",
+      "level": 2,
+      "unit": 12,
+      "stage": 1,
+      "theme": "여행 & 방학",
+      "words": [
+        {
+          "lemma": "vacation",
+          "definition": "a time when you do not work or study and can have fun",
+          "meaning_ko": "휴가",
+          "pos": "명사",
+          "hint": "v"
+        },
+        {
+          "lemma": "sightseeing",
+          "definition": "visiting interesting places when you travel",
+          "meaning_ko": "관광, 구경",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "hostel",
+          "definition": "a cheap place to sleep when you travel",
+          "meaning_ko": "호스텔",
+          "pos": "명사",
+          "hint": "h"
+        },
+        {
+          "lemma": "tour",
+          "definition": "a trip to visit places with a guide or a group",
+          "meaning_ko": "투어, 여행 상품",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "flight",
+          "definition": "a trip in an airplane from one place to another",
+          "meaning_ko": "비행, 항공편",
+          "pos": "명사",
+          "hint": "f"
+        },
+        {
+          "lemma": "luggage",
+          "definition": "the bags and suitcases you take when you travel",
+          "meaning_ko": "짐, 수하물",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "suitcase",
+          "definition": "a large bag with a handle that you use for traveling",
+          "meaning_ko": "여행 가방",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "souvenir",
+          "definition": "something you buy to remember a trip",
+          "meaning_ko": "기념품",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "review",
+          "definition": "what someone writes about a place or thing after using it",
+          "meaning_ko": "후기, 리뷰",
+          "pos": "명사",
+          "hint": "r"
+        }
+      ]
+    },
+    {
+      "id": "L2-U12-S2",
+      "level": 2,
+      "unit": 12,
+      "stage": 2,
+      "theme": "여행 & 방학",
+      "words": [
+        {
+          "lemma": "view",
+          "definition": "what you can see from a place",
+          "meaning_ko": "경치, 전망",
+          "pos": "명사",
+          "hint": "v"
+        },
+        {
+          "lemma": "sunset",
+          "definition": "the time when the sun goes down in the evening",
+          "meaning_ko": "일몰",
+          "pos": "명사",
+          "hint": "s"
+        },
+        {
+          "lemma": "airport",
+          "definition": "the place where airplanes take off and land",
+          "meaning_ko": "공항",
+          "pos": "명사",
+          "hint": "a"
+        },
+        {
+          "lemma": "list",
+          "definition": "a set of names or things written one after another",
+          "meaning_ko": "목록",
+          "pos": "명사",
+          "hint": "l"
+        },
+        {
+          "lemma": "tourist",
+          "definition": "a person who travels to visit a place for fun",
+          "meaning_ko": "관광객",
+          "pos": "명사",
+          "hint": "t"
+        },
+        {
+          "lemma": "carry",
+          "definition": "to hold something and take it with you",
+          "meaning_ko": "들다, 나르다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "unpack",
+          "definition": "to take things out of a bag or suitcase",
+          "meaning_ko": "짐을 풀다",
+          "pos": "동사",
+          "hint": "u"
+        },
+        {
+          "lemma": "choose",
+          "definition": "to pick one thing from two or more",
+          "meaning_ko": "고르다",
+          "pos": "동사",
+          "hint": "c"
+        },
+        {
+          "lemma": "lie",
+          "definition": "to be in a flat position on a surface",
+          "meaning_ko": "누워 있다, 눕다",
+          "pos": "동사",
+          "hint": "l"
+        }
+      ]
+    },
+    {
+      "id": "L2-U12-S3",
+      "level": 2,
+      "unit": 12,
+      "stage": 3,
+      "theme": "여행 & 방학",
+      "words": [
+        {
+          "lemma": "abroad",
+          "definition": "in or to a different country",
+          "meaning_ko": "해외에, 해외로",
+          "pos": "부사",
+          "hint": "a"
+        },
+        {
+          "lemma": "worried",
+          "definition": "feeling that something bad may happen",
+          "meaning_ko": "걱정하는",
+          "pos": "형용사",
+          "hint": "w"
+        },
+        {
+          "lemma": "relieved",
+          "definition": "feeling happy because something bad did not happen",
+          "meaning_ko": "안도한",
+          "pos": "형용사",
+          "hint": "r"
+        },
+        {
+          "lemma": "lonely",
+          "definition": "feeling sad because you are alone",
+          "meaning_ko": "외로운",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "local",
+          "definition": "from the place you are visiting; belonging to that area",
+          "meaning_ko": "현지의 / 현지인",
+          "pos": "형용사",
+          "hint": "l"
+        },
+        {
+          "lemma": "while",
+          "definition": "during the time that something is happening",
+          "meaning_ko": "~하는 동안",
+          "pos": "종속 접속사",
+          "hint": "w"
+        },
+        {
+          "lemma": "after",
+          "definition": "following the time that something happens",
+          "meaning_ko": "~한 후에",
+          "pos": "종속 접속사",
+          "hint": "a"
+        },
+        {
+          "lemma": "before",
+          "definition": "earlier than the time that something happens",
+          "meaning_ko": "~하기 전에",
+          "pos": "종속 접속사",
+          "hint": "b"
+        }
+      ]
+    }
+  ]
+}

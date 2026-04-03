@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crossword Puzzle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- 스킨 + 레이아웃 선택기 -->
+  <div style="display:flex; align-items:center; justify-content:center; flex-wrap:wrap; margin-bottom:12px;">
+    <div class="skin-picker" id="skinPicker" style="margin-bottom:0;">
+      <button class="skin-btn active" data-skin="classic" title="Classic Brown"></button>
+      <button class="skin-btn" data-skin="tdea" title="TDEA Platform"></button>
+      <button class="skin-btn" data-skin="hades" title="Hades"></button>
+      <button class="skin-btn" data-skin="lumines" title="Lumines"></button>
+      <button class="skin-btn" data-skin="cuphead" title="Cuphead"></button>
+      <button class="skin-btn" data-skin="persona5" title="Persona 5"></button>
+      <button class="skin-btn" data-skin="animalcrossing" title="Animal Crossing"></button>
+      <button class="skin-btn" data-skin="newspaper" title="Newspaper"></button>
+      <button class="skin-btn" data-skin="notebook" title="Notebook"></button>
+      <button class="skin-btn" data-skin="monument" title="Monument Valley"></button>
+      <button class="skin-btn" data-skin="stardew" title="Stardew Valley"></button>
+      <button class="skin-btn" data-skin="chalkboard" title="Chalkboard"></button>
+    </div>
+    <div class="layout-picker" id="layoutPicker">
+      <!-- Default: 가로 (그리드 왼 + 단서 오른) -->
+      <button class="layout-btn active" data-layout="default" title="Default (가로)">
+        <svg viewBox="0 0 20 20"><rect x="1" y="3" width="9" height="14" rx="1"/><rect x="12" y="3" width="7" height="14" rx="1"/></svg>
+      </button>
+      <!-- Vertical: 세로 -->
+      <button class="layout-btn" data-layout="vertical" title="Vertical (세로)">
+        <svg viewBox="0 0 20 20"><rect x="3" y="1" width="14" height="9" rx="1"/><rect x="3" y="12" width="14" height="7" rx="1"/></svg>
+      </button>
+      <!-- Reversed: 역방향 -->
+      <button class="layout-btn" data-layout="reversed" title="Reversed (역방향)">
+        <svg viewBox="0 0 20 20"><rect x="1" y="3" width="7" height="14" rx="1"/><rect x="10" y="3" width="9" height="14" rx="1"/></svg>
+      </button>
+      <!-- Compact: 그리드 풀 + 단서 하단 패널 -->
+      <button class="layout-btn" data-layout="compact" title="Compact (풀스크린)">
+        <svg viewBox="0 0 20 20"><rect x="2" y="1" width="16" height="12" rx="1"/><rect x="2" y="15" width="16" height="4" rx="1"/></svg>
+      </button>
+      <!-- Split: 3열 (Across | Grid | Down) -->
+      <button class="layout-btn" data-layout="split" title="Split (3열)">
+        <svg viewBox="0 0 20 20"><rect x="1" y="3" width="5" height="14" rx="1"/><rect x="7.5" y="3" width="5" height="14" rx="1"/><rect x="14" y="3" width="5" height="14" rx="1"/></svg>
+      </button>
+      <!-- Stacked: 그리드 중앙 + 단서 2열 아래 -->
+      <button class="layout-btn" data-layout="stacked" title="Stacked (2열 하단)">
+        <svg viewBox="0 0 20 20"><rect x="4" y="1" width="12" height="10" rx="1"/><rect x="1" y="13" width="8" height="6" rx="1"/><rect x="11" y="13" width="8" height="6" rx="1"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- 헤더 -->
+  <div class="header">
+    <button class="btn-back" id="backBtn">← Back</button>
+    <div class="header-left">
+      <h1>Crossword Puzzle</h1>
+      <p>Fill in all the words to complete!</p>
+    </div>
+    <div class="header-right">
+      <button class="btn-lang" id="langBtn">한국어</button>
+      <div class="timer" id="timer">00:00</div>
+    </div>
+  </div>
+
+  <!-- 진행도 -->
+  <div class="progress-bar-wrap">
+    <span class="progress-label">Progress</span>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <span class="progress-count"><span id="progressDone">0</span> / <span id="progressTotal">0</span> words</span>
+  </div>
+
+  <!-- 지시문 -->
+  <div class="instructions">
+    Click a clue or a square to start. Type your answer. Press <strong>Hint</strong> to see the first letter!
+  </div>
+
+  <!-- 메인 콘텐츠 -->
+  <div class="main">
+    <!-- 그리드 -->
+    <div class="grid-card">
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <!-- 단서 패널 -->
+    <div class="clues-card" id="cluesCard">
+      <button class="clues-toggle" id="cluesToggle">Clues</button>
+      <div class="clues-scroll">
+        <div class="clue-section">
+          <div class="clue-section-title">→ Across</div>
+          <div id="acrossClues" class="clues-list"></div>
+        </div>
+        <div class="clue-section">
+          <div class="clue-section-title">↓ Down</div>
+          <div id="downClues" class="clues-list"></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-hint" id="hintBtn">💡 Hint</button>
+        <button class="btn btn-check" id="checkBtn">✓ Check</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 모바일 온스크린 키보드 (터치 기기에서만 표시) -->
+  <div class="keyboard" id="keyboard" style="display:none">
+    <div class="kb-row">
+      <button class="kb-key" data-key="Q">Q</button>
+      <button class="kb-key" data-key="W">W</button>
+      <button class="kb-key" data-key="E">E</button>
+      <button class="kb-key" data-key="R">R</button>
+      <button class="kb-key" data-key="T">T</button>
+      <button class="kb-key" data-key="Y">Y</button>
+      <button class="kb-key" data-key="U">U</button>
+      <button class="kb-key" data-key="I">I</button>
+      <button class="kb-key" data-key="O">O</button>
+      <button class="kb-key" data-key="P">P</button>
+    </div>
+    <div class="kb-row">
+      <button class="kb-key" data-key="A">A</button>
+      <button class="kb-key" data-key="S">S</button>
+      <button class="kb-key" data-key="D">D</button>
+      <button class="kb-key" data-key="F">F</button>
+      <button class="kb-key" data-key="G">G</button>
+      <button class="kb-key" data-key="H">H</button>
+      <button class="kb-key" data-key="J">J</button>
+      <button class="kb-key" data-key="K">K</button>
+      <button class="kb-key" data-key="L">L</button>
+    </div>
+    <div class="kb-row">
+      <button class="kb-key kb-key-wide" data-key="BACKSPACE">⌫</button>
+      <button class="kb-key" data-key="Z">Z</button>
+      <button class="kb-key" data-key="X">X</button>
+      <button class="kb-key" data-key="C">C</button>
+      <button class="kb-key" data-key="V">V</button>
+      <button class="kb-key" data-key="B">B</button>
+      <button class="kb-key" data-key="N">N</button>
+      <button class="kb-key" data-key="M">M</button>
+      <button class="kb-key kb-key-wide" data-key="ENTER">↵</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="crossword.js"></script>
+<script src="game.js"></script>
+<script>
+  // Back 버튼
+  document.getElementById('backBtn').addEventListener('click', () => {
+    if (window.parent !== window) {
+      window.parent.postMessage({ type: 'GAME_EXIT' }, '*');
+    } else {
+      history.back();
+    }
+  });
+
+  // 레이아웃 전환
+  document.getElementById('layoutPicker').addEventListener('click', (e) => {
+    const btn = e.target.closest('.layout-btn');
+    if (!btn) return;
+    const layout = btn.dataset.layout;
+    if (layout === 'default') {
+      document.body.removeAttribute('data-layout');
+    } else {
+      document.body.setAttribute('data-layout', layout);
+    }
+    document.querySelectorAll('.layout-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    // compact 외 모드: collapsed 해제 (compact는 펼친 채로 시작)
+    const cluesCard = document.getElementById('cluesCard');
+    cluesCard.classList.remove('collapsed');
+    try { localStorage.setItem('crossword-layout', layout); } catch(e) {}
+  });
+  // compact 모드: 단서 토글
+  document.getElementById('cluesToggle').addEventListener('click', () => {
+    document.getElementById('cluesCard').classList.toggle('collapsed');
+  });
+  // 저장된 레이아웃 복원
+  try {
+    const savedLayout = localStorage.getItem('crossword-layout');
+    if (savedLayout && savedLayout !== 'default') {
+      document.body.setAttribute('data-layout', savedLayout);
+      document.querySelectorAll('.layout-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.layout === savedLayout);
+      });
+      // compact는 항상 펼친 채로 시작
+    }
+  } catch(e) {}
+
+  // 스킨 전환
+  document.getElementById('skinPicker').addEventListener('click', (e) => {
+    const btn = e.target.closest('.skin-btn');
+    if (!btn) return;
+    const skin = btn.dataset.skin;
+    document.body.setAttribute('data-theme', skin);
+    document.querySelectorAll('.skin-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    try { localStorage.setItem('crossword-skin', skin); } catch(e) {}
+  });
+  // 저장된 스킨 복원
+  try {
+    const saved = localStorage.getItem('crossword-skin');
+    if (saved) {
+      document.body.setAttribute('data-theme', saved);
+      document.querySelectorAll('.skin-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.skin === saved);
+      });
+    }
+  } catch(e) {}
+</script>
+</body>
+</html>

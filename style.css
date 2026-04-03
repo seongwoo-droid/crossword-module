@@ -1,0 +1,2843 @@
+/* ═══════════════════════════════════════════
+   테마 시스템 — CSS 변수 기반
+   body[data-theme="xxx"] 로 전환
+   ═══════════════════════════════════════════ */
+
+/* ─── Default: Classic Brown ─── */
+:root,
+body[data-theme="classic"] {
+  /* ─── Figma Button Design Tokens ─── */
+  --figma-primary: #1A82FF;
+  --figma-tertiary-border: #D3D5D9;
+  --figma-tertiary-hover: #F9FAFB;
+  --figma-tertiary-pressed: #F3F4F6;
+  --figma-disabled-bg: #F3F4F6;
+  --figma-disabled-border: #D3D5D9;
+  --figma-disabled-color: #C4C7CC;
+
+  --font-display: 'Georgia', serif;
+  --font-body: system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #FDF6EC;
+  --text: #2A1A0E;
+  --text-sub: #666;
+  --text-muted: #888;
+  --accent: #A0522D;
+  --accent-hover: #7A3A1A;
+  --accent-light: #C4A880;
+  --accent-bg: #F5E6CC;
+
+  --cell-blocked: #3D2010;
+  --cell-open: #FEF8F0;
+  --cell-open-border: #D4B896;
+  --cell-hover: #FAF0E2;
+  --cell-inword: #E8D4A8;
+  --cell-inword-border: #B8864A;
+  --cell-focus: #F5C87A;
+  --cell-focus-border: #C4892A;
+  --cell-correct: #D6EDDC;
+  --cell-correct-border: #8CC49A;
+  --cell-error: #F5DDD8;
+  --cell-error-border: #D4897A;
+
+  --clue-num: #A07848;
+  --clue-text: #4A3020;
+  --clue-active: #F5C87A;
+  --clue-done: #C4A880;
+  --clue-hover: #F5EAD8;
+  --clue-section-border: #E0C9A8;
+
+  --blank-typed: #4A3020;
+  --blank-filled: #3A7A4A;
+  --blank-hinted: #A07848;
+  --blank-border: #C4A880;
+
+  --hint-color: #A07848;
+  --hint-bg: #FEF8F0;
+  --hint-border: #D4B896;
+  --check-bg: #A0522D;
+  --check-color: #FEF8F0;
+
+  --progress-track: #DDD;
+  --progress-fill: #A0522D;
+  --progress-count: #A0522D;
+
+  --timer-color: #7A4A2A;
+  --header-border: #2A1A0E;
+  --instruction-border: #CCC;
+  --action-border: #E0E0E0;
+
+  --kb-bg: #FEF8F0;
+  --kb-border: #D4B896;
+  --kb-key-bg: #FFF8F0;
+  --kb-key-active: #F5C87A;
+
+  --cell-celebrate-mid: #5BA77A;
+  --cell-celebrate-mid-border: #3A8A5A;
+  --cell-celebrate-end: #8CC49A;
+  --clue-celebrate: #A8D8B5;
+  --clue-celebrate-mid: #D6F0DF;
+
+  --border-radius: 0px;
+  --cell-radius: 0px;
+  --btn-radius: 0px;
+}
+
+/* ─── TDEA 플랫폼 톤 ─── */
+body[data-theme="tdea"] {
+  --font-display: 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #FFFFFF;
+  --text: #1A1A1A;
+  --text-sub: #666;
+  --text-muted: #999;
+  --accent: #E0A020;
+  --accent-hover: #C89018;
+  --accent-light: #E8C870;
+  --accent-bg: #FDF6E8;
+
+  --cell-blocked: #2A2A2A;
+  --cell-open: #FAFAFA;
+  --cell-open-border: #D8D8D8;
+  --cell-hover: #F5F0E4;
+  --cell-inword: #F5EBCD;
+  --cell-inword-border: #D0A030;
+  --cell-focus: #F0DFA0;
+  --cell-focus-border: #C89018;
+  --cell-correct: #D4EDDA;
+  --cell-correct-border: #5CB85C;
+  --cell-error: #FDDEDE;
+  --cell-error-border: #E74C3C;
+
+  --clue-num: #C89018;
+  --clue-text: #333;
+  --clue-active: #F5EBCD;
+  --clue-done: #BBB;
+  --clue-hover: #FDF6E8;
+  --clue-section-border: #E0E0E0;
+
+  --blank-typed: #333;
+  --blank-filled: #5CB85C;
+  --blank-hinted: #C89018;
+  --blank-border: #D8D8D8;
+
+  --hint-color: #444;
+  --hint-bg: #FAFAFA;
+  --hint-border: #D8D8D8;
+  --check-bg: #E0A020;
+  --check-color: #FFFFFF;
+
+  --progress-track: #E0E0E0;
+  --progress-fill: #5CB85C;
+  --progress-count: #5CB85C;
+
+  --timer-color: #333;
+  --header-border: #E0E0E0;
+  --instruction-border: #D0A030;
+  --action-border: #E0E0E0;
+
+  --kb-bg: #F5F5F5;
+  --kb-border: #D8D8D8;
+  --kb-key-bg: #FAFAFA;
+  --kb-key-active: #F0DFA0;
+
+  --cell-celebrate-mid: #5CB85C;
+  --cell-celebrate-mid-border: #4CAE4C;
+  --cell-celebrate-end: #8CD98C;
+  --clue-celebrate: #C3E6CB;
+  --clue-celebrate-mid: #E8F5E9;
+
+  --border-radius: 12px;
+  --cell-radius: 4px;
+  --btn-radius: 8px;
+}
+
+/* ─── Hades (Supergiant Games) ─── */
+body[data-theme="hades"] {
+  --font-display: 'Palatino Linotype', 'Palatino', 'Book Antiqua', serif;
+  --font-body: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Consolas', monospace;
+
+  --bg: #F8F0E8;
+  --text: #3A1818;
+  --text-sub: #7A4A38;
+  --text-muted: #A08068;
+  --accent: #C03030;
+  --accent-hover: #981818;
+  --accent-light: #D4944C;
+  --accent-bg: #F5E8D8;
+
+  --cell-blocked: #4A2828;
+  --cell-open: #FFF8F0;
+  --cell-open-border: #D8B8A0;
+  --cell-hover: #F5E8D8;
+  --cell-inword: #F0D8C0;
+  --cell-inword-border: #C03030;
+  --cell-focus: #FFE0C0;
+  --cell-focus-border: #D4944C;
+  --cell-correct: #D8F0D0;
+  --cell-correct-border: #68A858;
+  --cell-error: #F8D0C8;
+  --cell-error-border: #C03030;
+
+  --clue-num: #D4944C;
+  --clue-text: #4A2828;
+  --clue-active: rgba(192, 48, 48, 0.1);
+  --clue-done: #B8A898;
+  --clue-hover: #F5E8D8;
+  --clue-section-border: #E0C8B0;
+
+  --blank-typed: #3A1818;
+  --blank-filled: #68A858;
+  --blank-hinted: #D4944C;
+  --blank-border: #D8B8A0;
+
+  --hint-color: #7A4A38;
+  --hint-bg: #FFF8F0;
+  --hint-border: #D8B8A0;
+  --check-bg: #C03030;
+  --check-color: #FFF8F0;
+
+  --progress-track: #E0C8B0;
+  --progress-fill: #C03030;
+  --progress-count: #D4944C;
+
+  --timer-color: #C03030;
+  --header-border: #D0A888;
+  --instruction-border: #C03030;
+  --action-border: #E0C8B0;
+
+  --kb-bg: #F5EDE4;
+  --kb-border: #E0C8B0;
+  --kb-key-bg: #FFF8F0;
+  --kb-key-active: rgba(192, 48, 48, 0.12);
+
+  --cell-celebrate-mid: #68A858;
+  --cell-celebrate-mid-border: #80C070;
+  --cell-celebrate-end: #D8F0D0;
+  --clue-celebrate: rgba(104, 168, 88, 0.15);
+  --clue-celebrate-mid: rgba(104, 168, 88, 0.08);
+
+  --border-radius: 2px;
+  --cell-radius: 2px;
+  --btn-radius: 3px;
+}
+
+/* ─── Lumines ─── */
+body[data-theme="lumines"] {
+  --font-display: 'Helvetica Neue', 'Arial', sans-serif;
+  --font-body: 'Helvetica Neue', 'Arial', sans-serif;
+  --font-mono: 'Menlo', 'Consolas', monospace;
+
+  --bg: #F5F3F8;
+  --text: #38304A;
+  --text-sub: #706888;
+  --text-muted: #9890A8;
+  --accent: #D06830;
+  --accent-hover: #B85820;
+  --accent-light: #B8A0C8;
+  --accent-bg: rgba(150, 130, 180, 0.08);
+
+  --cell-blocked: #484060;
+  --cell-open: #FAFAFA;
+  --cell-open-border: #D0C8D8;
+  --cell-hover: #EEEAF4;
+  --cell-inword: #E4DCF0;
+  --cell-inword-border: #9888B0;
+  --cell-focus: #F0DCD0;
+  --cell-focus-border: #D06830;
+  --cell-correct: #D8F0E0;
+  --cell-correct-border: #5CB868;
+  --cell-error: #F0D8D8;
+  --cell-error-border: #C85050;
+
+  --clue-num: #8878A0;
+  --clue-text: #484060;
+  --clue-active: rgba(208, 104, 48, 0.1);
+  --clue-done: #B8B0C0;
+  --clue-hover: rgba(150, 130, 180, 0.06);
+  --clue-section-border: #DDD8E4;
+
+  --blank-typed: #38304A;
+  --blank-filled: #5CB868;
+  --blank-hinted: #D06830;
+  --blank-border: #D0C8D8;
+
+  --hint-color: #706888;
+  --hint-bg: #FAFAFA;
+  --hint-border: #DDD8E4;
+  --check-bg: #D06830;
+  --check-color: #FFFFFF;
+
+  --progress-track: #DDD8E4;
+  --progress-fill: linear-gradient(90deg, #9888B0, #D06830);
+  --progress-count: #D06830;
+
+  --timer-color: #8878A0;
+  --header-border: #D8D0E0;
+  --instruction-border: #D06830;
+  --action-border: #E4DEE8;
+
+  --kb-bg: #F0EEF4;
+  --kb-border: #DDD8E4;
+  --kb-key-bg: #FAFAFA;
+  --kb-key-active: rgba(208, 104, 48, 0.15);
+
+  --cell-celebrate-mid: #5CB868;
+  --cell-celebrate-mid-border: #78D088;
+  --cell-celebrate-end: #D8F0E0;
+  --clue-celebrate: rgba(92, 184, 104, 0.15);
+  --clue-celebrate-mid: rgba(92, 184, 104, 0.08);
+
+  --border-radius: 6px;
+  --cell-radius: 3px;
+  --btn-radius: 6px;
+}
+
+/* ─── Cuphead (1930s Cartoon) ─── */
+body[data-theme="cuphead"] {
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Comic Sans MS', 'Chalkboard SE', cursive, system-ui;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #FFF8E8;
+  --text: #2C1810;
+  --text-sub: #6A4A38;
+  --text-muted: #9A8070;
+  --accent: #C02020;
+  --accent-hover: #981818;
+  --accent-light: #E8A870;
+  --accent-bg: #FFF0D8;
+
+  --cell-blocked: #2C1810;
+  --cell-open: #FFFDF5;
+  --cell-open-border: #8A6A50;
+  --cell-hover: #FFF4E0;
+  --cell-inword: #FFE8C0;
+  --cell-inword-border: #C08040;
+  --cell-focus: #FFDDA0;
+  --cell-focus-border: #C02020;
+  --cell-correct: #D8F0C8;
+  --cell-correct-border: #5A9A40;
+  --cell-error: #FFD8D0;
+  --cell-error-border: #C02020;
+
+  --clue-num: #C02020;
+  --clue-text: #3A2418;
+  --clue-active: #FFE8C0;
+  --clue-done: #B0A090;
+  --clue-hover: #FFF4E0;
+  --clue-section-border: #D8C0A0;
+
+  --blank-typed: #2C1810;
+  --blank-filled: #5A9A40;
+  --blank-hinted: #C08040;
+  --blank-border: #B09878;
+
+  --hint-color: #6A4A38;
+  --hint-bg: #FFFDF5;
+  --hint-border: #D8C0A0;
+  --check-bg: #C02020;
+  --check-color: #FFF8E8;
+
+  --progress-track: #E0D0B8;
+  --progress-fill: #C02020;
+  --progress-count: #C02020;
+
+  --timer-color: #C02020;
+  --header-border: #2C1810;
+  --instruction-border: #C02020;
+  --action-border: #D8C0A0;
+
+  --kb-bg: #FFF4E0;
+  --kb-border: #D8C0A0;
+  --kb-key-bg: #FFFDF5;
+  --kb-key-active: #FFE8C0;
+
+  --cell-celebrate-mid: #5A9A40;
+  --cell-celebrate-mid-border: #78B860;
+  --cell-celebrate-end: #D8F0C8;
+  --clue-celebrate: rgba(90, 154, 64, 0.15);
+  --clue-celebrate-mid: rgba(90, 154, 64, 0.08);
+
+  --border-radius: 10px;
+  --cell-radius: 6px;
+  --btn-radius: 20px;
+}
+
+/* ─── Persona 5 ─── */
+body[data-theme="persona5"] {
+  --font-display: 'Helvetica Neue', 'Arial Black', sans-serif;
+  --font-body: 'Helvetica Neue', 'Arial', sans-serif;
+  --font-mono: 'Menlo', monospace;
+
+  --bg: #F2F0F0;
+  --text: #1A1A1A;
+  --text-sub: #555;
+  --text-muted: #888;
+  --accent: #E02030;
+  --accent-hover: #B81820;
+  --accent-light: #F08080;
+  --accent-bg: rgba(224, 32, 48, 0.06);
+
+  --cell-blocked: #1A1A1A;
+  --cell-open: #FFFFFF;
+  --cell-open-border: #1A1A1A;
+  --cell-hover: #F8F0F0;
+  --cell-inword: #FFE8E8;
+  --cell-inword-border: #E02030;
+  --cell-focus: #FFD0D0;
+  --cell-focus-border: #E02030;
+  --cell-correct: #D8F0D8;
+  --cell-correct-border: #40A040;
+  --cell-error: #FFD0D0;
+  --cell-error-border: #E02030;
+
+  --clue-num: #E02030;
+  --clue-text: #1A1A1A;
+  --clue-active: rgba(224, 32, 48, 0.08);
+  --clue-done: #AAA;
+  --clue-hover: rgba(224, 32, 48, 0.04);
+  --clue-section-border: #1A1A1A;
+
+  --blank-typed: #1A1A1A;
+  --blank-filled: #40A040;
+  --blank-hinted: #E02030;
+  --blank-border: #1A1A1A;
+
+  --hint-color: #555;
+  --hint-bg: #FFFFFF;
+  --hint-border: #1A1A1A;
+  --check-bg: #E02030;
+  --check-color: #FFFFFF;
+
+  --progress-track: #DDD;
+  --progress-fill: #E02030;
+  --progress-count: #E02030;
+
+  --timer-color: #E02030;
+  --header-border: #1A1A1A;
+  --instruction-border: #E02030;
+  --action-border: #DDD;
+
+  --kb-bg: #F2F0F0;
+  --kb-border: #1A1A1A;
+  --kb-key-bg: #FFFFFF;
+  --kb-key-active: rgba(224, 32, 48, 0.15);
+
+  --cell-celebrate-mid: #40A040;
+  --cell-celebrate-mid-border: #60C060;
+  --cell-celebrate-end: #D8F0D8;
+  --clue-celebrate: rgba(64, 160, 64, 0.12);
+  --clue-celebrate-mid: rgba(64, 160, 64, 0.06);
+
+  --border-radius: 0px;
+  --cell-radius: 0px;
+  --btn-radius: 0px;
+}
+
+/* ─── Animal Crossing ─── */
+body[data-theme="animalcrossing"] {
+  --font-display: 'Trebuchet MS', 'Nunito', system-ui, sans-serif;
+  --font-body: 'Trebuchet MS', 'Nunito', system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #F4F6F4;
+  --text: #485850;
+  --text-sub: #708078;
+  --text-muted: #98A8A0;
+  --accent: #7AAA88;
+  --accent-hover: #609878;
+  --accent-light: #B0C8B8;
+  --accent-bg: #EDF2EE;
+
+  --cell-blocked: #8A9890;
+  --cell-open: #FAFAF8;
+  --cell-open-border: #C8D0C8;
+  --cell-hover: #EDF2EE;
+  --cell-inword: #DDE8E0;
+  --cell-inword-border: #98B8A0;
+  --cell-focus: #F0E4C8;
+  --cell-focus-border: #D0A848;
+  --cell-correct: #D8E8D8;
+  --cell-correct-border: #7AAA88;
+  --cell-error: #F0DCD8;
+  --cell-error-border: #C89080;
+
+  --clue-num: #D0A848;
+  --clue-text: #485850;
+  --clue-active: #DDE8E0;
+  --clue-done: #B8C0B8;
+  --clue-hover: #EDF2EE;
+  --clue-section-border: #D0D8D0;
+
+  --blank-typed: #485850;
+  --blank-filled: #7AAA88;
+  --blank-hinted: #D0A848;
+  --blank-border: #C8D0C8;
+
+  --hint-color: #708078;
+  --hint-bg: #FAFAF8;
+  --hint-border: #D0D8D0;
+  --check-bg: #7AAA88;
+  --check-color: #FFFFFF;
+
+  --progress-track: #D0D8D0;
+  --progress-fill: #7AAA88;
+  --progress-count: #7AAA88;
+
+  --timer-color: #708078;
+  --header-border: #C8D0C8;
+  --instruction-border: #7AAA88;
+  --action-border: #D8E0D8;
+
+  --kb-bg: #EDF2EE;
+  --kb-border: #D0D8D0;
+  --kb-key-bg: #FAFAF8;
+  --kb-key-active: #DDE8E0;
+
+  --cell-celebrate-mid: #68B878;
+  --cell-celebrate-mid-border: #88D898;
+  --cell-celebrate-end: #C8F0D0;
+  --clue-celebrate: rgba(104, 184, 120, 0.15);
+  --clue-celebrate-mid: rgba(104, 184, 120, 0.08);
+
+  --border-radius: 16px;
+  --cell-radius: 8px;
+  --btn-radius: 24px;
+}
+
+/* ─── Newspaper Crossword ─── */
+body[data-theme="newspaper"] {
+  --font-display: 'Times New Roman', 'Georgia', serif;
+  --font-body: 'Times New Roman', 'Georgia', serif;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #F5F2EC;
+  --text: #1A1A1A;
+  --text-sub: #444;
+  --text-muted: #888;
+  --accent: #1A1A1A;
+  --accent-hover: #333;
+  --accent-light: #888;
+  --accent-bg: #EEEAE4;
+
+  --cell-blocked: #1A1A1A;
+  --cell-open: #FFFFFF;
+  --cell-open-border: #1A1A1A;
+  --cell-hover: #F8F6F0;
+  --cell-inword: #F0ECE4;
+  --cell-inword-border: #1A1A1A;
+  --cell-focus: #FFFDE0;
+  --cell-focus-border: #1A1A1A;
+  --cell-correct: #E0F0E0;
+  --cell-correct-border: #1A1A1A;
+  --cell-error: #F0D8D8;
+  --cell-error-border: #1A1A1A;
+
+  --clue-num: #1A1A1A;
+  --clue-text: #1A1A1A;
+  --clue-active: #FFFDE0;
+  --clue-done: #AAA;
+  --clue-hover: #F0ECE4;
+  --clue-section-border: #1A1A1A;
+
+  --blank-typed: #1A1A1A;
+  --blank-filled: #1A1A1A;
+  --blank-hinted: #888;
+  --blank-border: #1A1A1A;
+
+  --hint-color: #1A1A1A;
+  --hint-bg: #FFFFFF;
+  --hint-border: #1A1A1A;
+  --check-bg: #1A1A1A;
+  --check-color: #FFFFFF;
+
+  --progress-track: #CCC;
+  --progress-fill: #1A1A1A;
+  --progress-count: #1A1A1A;
+
+  --timer-color: #1A1A1A;
+  --header-border: #1A1A1A;
+  --instruction-border: #1A1A1A;
+  --action-border: #CCC;
+
+  --kb-bg: #F5F2EC;
+  --kb-border: #1A1A1A;
+  --kb-key-bg: #FFFFFF;
+  --kb-key-active: #FFFDE0;
+
+  --cell-celebrate-mid: #1A1A1A;
+  --cell-celebrate-mid-border: #444;
+  --cell-celebrate-end: #E0F0E0;
+  --clue-celebrate: rgba(0, 0, 0, 0.05);
+  --clue-celebrate-mid: rgba(0, 0, 0, 0.02);
+
+  --border-radius: 0px;
+  --cell-radius: 0px;
+  --btn-radius: 0px;
+}
+
+/* ─── Notebook (연습장) ─── */
+body[data-theme="notebook"] {
+  --font-display: 'Comic Sans MS', 'Chalkboard SE', cursive, system-ui;
+  --font-body: 'Comic Sans MS', 'Chalkboard SE', cursive, system-ui;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #FAFAF6;
+  --text: #2848A0;
+  --text-sub: #5070C0;
+  --text-muted: #90A0C0;
+  --accent: #2848A0;
+  --accent-hover: #1A3880;
+  --accent-light: #90A8D8;
+  --accent-bg: #EEF2FA;
+
+  --cell-blocked: #C8C0B8;
+  --cell-open: #FFFFFF;
+  --cell-open-border: #90A8D8;
+  --cell-hover: #F4F6FC;
+  --cell-inword: #E4EAFA;
+  --cell-inword-border: #6880C0;
+  --cell-focus: #D0DCFA;
+  --cell-focus-border: #2848A0;
+  --cell-correct: #D0F0D8;
+  --cell-correct-border: #50A060;
+  --cell-error: #FAD8D8;
+  --cell-error-border: #D05050;
+
+  --clue-num: #D05050;
+  --clue-text: #2848A0;
+  --clue-active: #E4EAFA;
+  --clue-done: #B0B8C8;
+  --clue-hover: #F4F6FC;
+  --clue-section-border: #C8D0E0;
+
+  --blank-typed: #2848A0;
+  --blank-filled: #50A060;
+  --blank-hinted: #D05050;
+  --blank-border: #90A8D8;
+
+  --hint-color: #5070C0;
+  --hint-bg: #FFFFFF;
+  --hint-border: #C8D0E0;
+  --check-bg: #2848A0;
+  --check-color: #FFFFFF;
+
+  --progress-track: #D0D8E8;
+  --progress-fill: #2848A0;
+  --progress-count: #2848A0;
+
+  --timer-color: #D05050;
+  --header-border: #C8D0E0;
+  --instruction-border: #D05050;
+  --action-border: #D8E0E8;
+
+  --kb-bg: #F4F6FC;
+  --kb-border: #C8D0E0;
+  --kb-key-bg: #FFFFFF;
+  --kb-key-active: #D0DCFA;
+
+  --cell-celebrate-mid: #50A060;
+  --cell-celebrate-mid-border: #70C080;
+  --cell-celebrate-end: #D0F0D8;
+  --clue-celebrate: rgba(80, 160, 96, 0.12);
+  --clue-celebrate-mid: rgba(80, 160, 96, 0.06);
+
+  --border-radius: 4px;
+  --cell-radius: 2px;
+  --btn-radius: 8px;
+}
+
+/* ─── Monument Valley ─── */
+body[data-theme="monument"] {
+  --font-display: 'Futura', 'Trebuchet MS', 'Helvetica Neue', sans-serif;
+  --font-body: 'Futura', 'Trebuchet MS', 'Helvetica Neue', sans-serif;
+  --font-mono: 'Menlo', monospace;
+
+  --bg: #F0EDE8;
+  --text: #5A5068;
+  --text-sub: #8078A0;
+  --text-muted: #A8A0B8;
+  --accent: #E8987A;
+  --accent-hover: #D08060;
+  --accent-light: #F0C8B0;
+  --accent-bg: #F8F0EC;
+
+  --cell-blocked: #C8B8D0;
+  --cell-open: #FAF8F5;
+  --cell-open-border: #D8D0E0;
+  --cell-hover: #F0ECF4;
+  --cell-inword: #E8E0F0;
+  --cell-inword-border: #B8A8D0;
+  --cell-focus: #F8E0D0;
+  --cell-focus-border: #E8987A;
+  --cell-correct: #D8E8D8;
+  --cell-correct-border: #88B890;
+  --cell-error: #F0D8D0;
+  --cell-error-border: #D09080;
+
+  --clue-num: #E8987A;
+  --clue-text: #5A5068;
+  --clue-active: rgba(232, 152, 122, 0.1);
+  --clue-done: #B8B0C0;
+  --clue-hover: #F0ECF4;
+  --clue-section-border: #D8D0E0;
+
+  --blank-typed: #5A5068;
+  --blank-filled: #88B890;
+  --blank-hinted: #E8987A;
+  --blank-border: #D8D0E0;
+
+  --hint-color: #8078A0;
+  --hint-bg: #FAF8F5;
+  --hint-border: #D8D0E0;
+  --check-bg: #E8987A;
+  --check-color: #FFFFFF;
+
+  --progress-track: #D8D0E0;
+  --progress-fill: #E8987A;
+  --progress-count: #E8987A;
+
+  --timer-color: #B8A8D0;
+  --header-border: #D8D0E0;
+  --instruction-border: #E8987A;
+  --action-border: #E0D8E8;
+
+  --kb-bg: #F0ECF4;
+  --kb-border: #D8D0E0;
+  --kb-key-bg: #FAF8F5;
+  --kb-key-active: rgba(232, 152, 122, 0.15);
+
+  --cell-celebrate-mid: #88B890;
+  --cell-celebrate-mid-border: #A0D0A8;
+  --cell-celebrate-end: #D8E8D8;
+  --clue-celebrate: rgba(136, 184, 144, 0.12);
+  --clue-celebrate-mid: rgba(136, 184, 144, 0.06);
+
+  --border-radius: 0px;
+  --cell-radius: 0px;
+  --btn-radius: 0px;
+}
+
+/* ─── Stardew Valley ─── */
+body[data-theme="stardew"] {
+  --font-display: 'Courier New', 'Consolas', monospace;
+  --font-body: system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #F5F0E0;
+  --text: #4A3828;
+  --text-sub: #786048;
+  --text-muted: #A09070;
+  --accent: #6A9840;
+  --accent-hover: #508030;
+  --accent-light: #A8C880;
+  --accent-bg: #ECF0E0;
+
+  --cell-blocked: #6A5840;
+  --cell-open: #FFFEF5;
+  --cell-open-border: #C8B890;
+  --cell-hover: #F8F0D8;
+  --cell-inword: #E8E0C0;
+  --cell-inword-border: #A8C880;
+  --cell-focus: #D0E8A8;
+  --cell-focus-border: #6A9840;
+  --cell-correct: #C8E8B0;
+  --cell-correct-border: #6A9840;
+  --cell-error: #F0D0C0;
+  --cell-error-border: #C87050;
+
+  --clue-num: #C87050;
+  --clue-text: #4A3828;
+  --clue-active: #E8E0C0;
+  --clue-done: #B8A888;
+  --clue-hover: #F0E8D0;
+  --clue-section-border: #D0C0A0;
+
+  --blank-typed: #4A3828;
+  --blank-filled: #6A9840;
+  --blank-hinted: #C87050;
+  --blank-border: #C8B890;
+
+  --hint-color: #786048;
+  --hint-bg: #FFFEF5;
+  --hint-border: #D0C0A0;
+  --check-bg: #6A9840;
+  --check-color: #FFFFFF;
+
+  --progress-track: #D0C0A0;
+  --progress-fill: #6A9840;
+  --progress-count: #6A9840;
+
+  --timer-color: #C87050;
+  --header-border: #C8B890;
+  --instruction-border: #6A9840;
+  --action-border: #D8C8A8;
+
+  --kb-bg: #F0E8D0;
+  --kb-border: #D0C0A0;
+  --kb-key-bg: #FFFEF5;
+  --kb-key-active: #D0E8A8;
+
+  --cell-celebrate-mid: #6A9840;
+  --cell-celebrate-mid-border: #88B860;
+  --cell-celebrate-end: #C8E8B0;
+  --clue-celebrate: rgba(106, 152, 64, 0.12);
+  --clue-celebrate-mid: rgba(106, 152, 64, 0.06);
+
+  --border-radius: 2px;
+  --cell-radius: 2px;
+  --btn-radius: 4px;
+}
+
+/* ─── 칠판 (Chalkboard) ─── */
+body[data-theme="chalkboard"] {
+  --font-display: 'Comic Sans MS', 'Chalkboard SE', cursive, system-ui;
+  --font-body: 'Comic Sans MS', 'Chalkboard SE', cursive, system-ui;
+  --font-mono: 'Courier New', monospace;
+
+  --bg: #2B4038;
+  --text: #E8E0D0;
+  --text-sub: #B8B0A0;
+  --text-muted: #908880;
+  --accent: #E8E0D0;
+  --accent-hover: #D0C8B8;
+  --accent-light: #B8B0A0;
+  --accent-bg: rgba(232, 224, 208, 0.08);
+
+  --cell-blocked: #1E3028;
+  --cell-open: rgba(232, 224, 208, 0.06);
+  --cell-open-border: rgba(232, 224, 208, 0.25);
+  --cell-hover: rgba(232, 224, 208, 0.1);
+  --cell-inword: rgba(232, 224, 208, 0.12);
+  --cell-inword-border: rgba(232, 224, 208, 0.4);
+  --cell-focus: rgba(255, 220, 100, 0.15);
+  --cell-focus-border: #FFDC64;
+  --cell-correct: rgba(160, 220, 140, 0.15);
+  --cell-correct-border: rgba(160, 220, 140, 0.5);
+  --cell-error: rgba(240, 140, 120, 0.15);
+  --cell-error-border: rgba(240, 140, 120, 0.5);
+
+  --clue-num: #FFDC64;
+  --clue-text: #D8D0C0;
+  --clue-active: rgba(255, 220, 100, 0.1);
+  --clue-done: #607058;
+  --clue-hover: rgba(232, 224, 208, 0.05);
+  --clue-section-border: rgba(232, 224, 208, 0.15);
+
+  --blank-typed: #E8E0D0;
+  --blank-filled: #A0DC8C;
+  --blank-hinted: #FFDC64;
+  --blank-border: rgba(232, 224, 208, 0.25);
+
+  --hint-color: #E8E0D0;
+  --hint-bg: rgba(232, 224, 208, 0.06);
+  --hint-border: rgba(232, 224, 208, 0.2);
+  --check-bg: rgba(232, 224, 208, 0.15);
+  --check-color: #E8E0D0;
+
+  --progress-track: rgba(232, 224, 208, 0.15);
+  --progress-fill: #FFDC64;
+  --progress-count: #FFDC64;
+
+  --timer-color: #FFDC64;
+  --header-border: rgba(232, 224, 208, 0.2);
+  --instruction-border: rgba(255, 220, 100, 0.3);
+  --action-border: rgba(232, 224, 208, 0.1);
+
+  --kb-bg: rgba(232, 224, 208, 0.04);
+  --kb-border: rgba(232, 224, 208, 0.15);
+  --kb-key-bg: rgba(232, 224, 208, 0.06);
+  --kb-key-active: rgba(255, 220, 100, 0.15);
+
+  --cell-celebrate-mid: rgba(160, 220, 140, 0.3);
+  --cell-celebrate-mid-border: #A0DC8C;
+  --cell-celebrate-end: rgba(160, 220, 140, 0.1);
+  --clue-celebrate: rgba(160, 220, 140, 0.1);
+  --clue-celebrate-mid: rgba(160, 220, 140, 0.05);
+
+  --border-radius: 2px;
+  --cell-radius: 2px;
+  --btn-radius: 4px;
+}
+
+/* ═══════════════════════════════════════════
+   Cuphead 전용: 1930년대 빈티지 카툰
+   ═══════════════════════════════════════════ */
+
+/* 필름 그레인 오버레이 */
+body[data-theme="cuphead"]::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.4;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E");
+  z-index: 9998;
+}
+
+body[data-theme="cuphead"] {
+  background: #FFF8E8;
+  background-image:
+    radial-gradient(circle at 15% 25%, rgba(200, 160, 100, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 85% 75%, rgba(192, 32, 32, 0.05) 0%, transparent 50%);
+}
+
+/* 헤더: 굵은 잉크 테두리 + 이탤릭 제목 */
+body[data-theme="cuphead"] .header {
+  border-bottom: 3.5px solid #2C1810;
+  position: relative;
+}
+
+body[data-theme="cuphead"] .header-left h1 {
+  font-style: italic;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 0 rgba(44, 24, 16, 0.08);
+  font-size: clamp(20px, 4.5vw, 28px);
+}
+
+/* 그리드: 둥근 프레임 + 두꺼운 외곽선 */
+body[data-theme="cuphead"] .grid {
+  padding: 8px;
+  border: 3.5px solid #2C1810;
+  border-radius: 14px;
+  background: #FFFDF5;
+  box-shadow: 4px 4px 0 rgba(44, 24, 16, 0.1);
+}
+
+/* 셀: 잉크 테두리 + 둥근 손그림 느낌 */
+body[data-theme="cuphead"] .cell.open {
+  border: 2.5px solid #8A6A50;
+  border-radius: 6px;
+  box-shadow: 1.5px 1.5px 0 rgba(44, 24, 16, 0.08);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+body[data-theme="cuphead"] .cell.open:hover {
+  transform: scale(1.04);
+  box-shadow: 2px 2px 0 rgba(44, 24, 16, 0.12);
+}
+
+body[data-theme="cuphead"] .cell.open:focus {
+  border-color: #C02020;
+  box-shadow: 2.5px 2.5px 0 rgba(192, 32, 32, 0.15);
+  transform: scale(1.04);
+}
+
+body[data-theme="cuphead"] .cell.open.correct {
+  border-color: #5A9A40;
+  background: #E8F8D8;
+}
+
+body[data-theme="cuphead"] .cell.blocked {
+  border-radius: 6px;
+  background: #2C1810;
+  box-shadow: 1.5px 1.5px 0 rgba(44, 24, 16, 0.15);
+}
+
+/* 단서 카드: 둥근 카드 + 그림자 */
+body[data-theme="cuphead"] .clues-card {
+  border: 3px solid #2C1810;
+  border-radius: 14px;
+  padding: 14px;
+  background: #FFFDF5;
+  box-shadow: 4px 4px 0 rgba(44, 24, 16, 0.1);
+}
+
+body[data-theme="cuphead"] .clue-section-title {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  letter-spacing: 3px;
+  font-size: 11px;
+  border-bottom: 2.5px solid #2C1810;
+}
+
+body[data-theme="cuphead"] .clue-item {
+  border-radius: 8px;
+}
+
+body[data-theme="cuphead"] .clue-item.active {
+  background: #FFE8C0;
+  border: 1.5px dashed #C08040;
+}
+
+/* 버튼: 카툰 스타일 — 둥근 필 + 굵은 외곽선 + 드롭섀도 */
+body[data-theme="cuphead"] .btn-check {
+  border: 3px solid #2C1810;
+  border-radius: 24px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  box-shadow: 3px 3px 0 rgba(44, 24, 16, 0.15);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+body[data-theme="cuphead"] .btn-check:hover {
+  transform: translateY(-1px);
+  box-shadow: 4px 5px 0 rgba(44, 24, 16, 0.15);
+}
+
+body[data-theme="cuphead"] .btn-check:active {
+  transform: translateY(2px);
+  box-shadow: 1px 1px 0 rgba(44, 24, 16, 0.15);
+}
+
+body[data-theme="cuphead"] .btn-hint {
+  border: 3px solid #8A6A50;
+  border-radius: 24px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 3px 3px 0 rgba(44, 24, 16, 0.1);
+}
+
+body[data-theme="cuphead"] .btn-hint:hover {
+  transform: translateY(-1px);
+  box-shadow: 4px 5px 0 rgba(44, 24, 16, 0.1);
+}
+
+/* 진행바: 둥근 트랙 */
+body[data-theme="cuphead"] .progress-track {
+  height: 6px;
+  border-radius: 3px;
+  border: 1.5px solid #B09878;
+  background: #FFF4E0;
+}
+
+body[data-theme="cuphead"] .progress-fill {
+  border-radius: 2px;
+}
+
+/* 타이머: 약간 기울어진 느낌 */
+body[data-theme="cuphead"] .timer {
+  font-style: italic;
+}
+
+/* 키보드: 카툰 키 */
+body[data-theme="cuphead"] .kb-key {
+  border: 2.5px solid #8A6A50;
+  border-radius: 10px;
+  box-shadow: 2px 2px 0 rgba(44, 24, 16, 0.1);
+  font-weight: 800;
+}
+
+body[data-theme="cuphead"] .kb-key:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+/* ═══════════════════════════════════════════
+   Lumines 전용: 리듬게임 블록 기하학
+   ═══════════════════════════════════════════ */
+body[data-theme="lumines"] {
+  background:
+    /* 미묘한 격자 패턴 */
+    linear-gradient(rgba(152, 136, 176, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(152, 136, 176, 0.04) 1px, transparent 1px),
+    linear-gradient(160deg, #F5F3F8 0%, #EEEAF4 40%, #F4F0F8 70%, #F8F4F0 100%);
+  background-size: 20px 20px, 20px 20px, 100% 100%;
+  background-attachment: fixed;
+}
+
+/* 헤더: 깔끔한 미니멀 라인 */
+body[data-theme="lumines"] .header {
+  border-bottom: 1px solid #D8D0E0;
+  padding-bottom: 16px;
+}
+
+body[data-theme="lumines"] .header-left h1 {
+  font-weight: 300;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: clamp(16px, 3.5vw, 22px);
+}
+
+/* 그리드: 블록 컨테이너 — 입체감 */
+body[data-theme="lumines"] .grid {
+  padding: 4px;
+  background: rgba(152, 136, 176, 0.06);
+  border: 1px solid #D8D0E0;
+  gap: 1px;
+}
+
+/* 셀: 입체 블록 느낌 */
+body[data-theme="lumines"] .cell.open {
+  border: none;
+  box-shadow:
+    inset 1px 1px 0 rgba(255,255,255,0.8),
+    inset -1px -1px 0 rgba(100, 80, 140, 0.1),
+    0 1px 2px rgba(80, 60, 120, 0.08);
+  border-radius: 1px;
+  transition: transform 0.08s, box-shadow 0.08s;
+}
+
+body[data-theme="lumines"] .cell.open:hover {
+  box-shadow:
+    inset 1px 1px 0 rgba(255,255,255,0.9),
+    inset -1px -1px 0 rgba(100, 80, 140, 0.15),
+    0 2px 4px rgba(80, 60, 120, 0.12);
+}
+
+body[data-theme="lumines"] .cell.open:focus {
+  background: #F0DCD0;
+  box-shadow:
+    inset 1px 1px 0 rgba(255,255,255,0.9),
+    inset -1px -1px 0 rgba(208, 104, 48, 0.15),
+    0 0 0 2px rgba(208, 104, 48, 0.2);
+  transform: scale(1.05);
+}
+
+body[data-theme="lumines"] .cell.open.in-word {
+  background: #E4DCF0;
+  box-shadow:
+    inset 1px 1px 0 rgba(255,255,255,0.8),
+    inset -1px -1px 0 rgba(100, 80, 140, 0.15),
+    0 1px 3px rgba(152, 136, 176, 0.15);
+}
+
+body[data-theme="lumines"] .cell.open.correct {
+  background: #D8F0E0;
+  box-shadow:
+    inset 1px 1px 0 rgba(255,255,255,0.8),
+    inset -1px -1px 0 rgba(60, 120, 60, 0.1),
+    0 1px 2px rgba(92, 184, 104, 0.15);
+}
+
+body[data-theme="lumines"] .cell.blocked {
+  background: #484060;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.05);
+}
+
+/* 단서 카드: 미니멀 유리 패널 */
+body[data-theme="lumines"] .clues-card {
+  background: rgba(250, 248, 255, 0.7);
+  border: 1px solid #D8D0E0;
+  backdrop-filter: blur(4px);
+  padding: 12px;
+}
+
+body[data-theme="lumines"] .clue-section-title {
+  font-weight: 300;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #DDD8E4;
+  font-size: 9px;
+}
+
+body[data-theme="lumines"] .clue-item.active {
+  background: rgba(208, 104, 48, 0.06);
+  border-left: 2px solid #D06830;
+  padding-left: 8px;
+}
+
+/* 버튼: 플랫 + 그라데이션 */
+body[data-theme="lumines"] .btn-check {
+  background: linear-gradient(135deg, #D06830, #B04868);
+  border: none;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+body[data-theme="lumines"] .btn-check:hover {
+  background: linear-gradient(135deg, #B85820, #983858);
+}
+
+body[data-theme="lumines"] .btn-hint {
+  border: 1px solid #D8D0E0;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+/* 진행바: 그라데이션 트랙 */
+body[data-theme="lumines"] .progress-track {
+  height: 3px;
+  background: #E4DEE8;
+}
+
+body[data-theme="lumines"] .progress-fill {
+  background: linear-gradient(90deg, #9888B0, #D06830);
+}
+
+/* 키보드: 플랫 블록 */
+body[data-theme="lumines"] .kb-key {
+  border: none;
+  background: rgba(152, 136, 176, 0.08);
+  border-radius: 2px;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.6), 0 1px 2px rgba(80,60,120,0.08);
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* ─── 스킨 선택기 ─── */
+.skin-picker {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+.skin-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2.5px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.15s;
+  position: relative;
+}
+.skin-btn:hover { transform: scale(1.15); }
+.skin-btn.active { border-color: var(--text); transform: scale(1.15); }
+.skin-btn[data-skin="classic"]  { background: linear-gradient(135deg, #FDF6EC 50%, #A0522D 50%); }
+.skin-btn[data-skin="tdea"]     { background: linear-gradient(135deg, #FAFAFA 50%, #E0A020 50%); }
+.skin-btn[data-skin="hades"]    { background: linear-gradient(135deg, #F8F0E8 50%, #C03030 50%); }
+.skin-btn[data-skin="lumines"]  { background: linear-gradient(135deg, #F5F3F8 50%, #9888B0 50%); }
+.skin-btn[data-skin="cuphead"]  { background: linear-gradient(135deg, #FFF8E8 50%, #C02020 50%); }
+.skin-btn[data-skin="persona5"] { background: linear-gradient(135deg, #F2F0F0 50%, #E02030 50%); }
+.skin-btn[data-skin="animalcrossing"] { background: linear-gradient(135deg, #F4F6F4 50%, #7AAA88 50%); }
+.skin-btn[data-skin="newspaper"] { background: linear-gradient(135deg, #F5F2EC 50%, #1A1A1A 50%); }
+.skin-btn[data-skin="notebook"] { background: linear-gradient(135deg, #FAFAF6 50%, #2848A0 50%); }
+.skin-btn[data-skin="monument"] { background: linear-gradient(135deg, #F0EDE8 50%, #E8987A 50%); }
+.skin-btn[data-skin="stardew"]  { background: linear-gradient(135deg, #F5F0E0 50%, #6A9840 50%); }
+.skin-btn[data-skin="chalkboard"] { background: linear-gradient(135deg, #2B4038 50%, #FFDC64 50%); }
+
+/* ═══════════════════════════════════════════
+   공통 스타일 — CSS 변수 참조
+   ═══════════════════════════════════════════ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-display);
+  background: var(--bg);
+  min-height: 100vh;
+  padding: clamp(16px, 3vw, 32px);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ─── 헤더 ─── */
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--header-border);
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.header-left h1 {
+  font-size: clamp(18px, 4vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-family: var(--font-display);
+}
+
+.header-left p {
+  font-size: clamp(11px, 2vw, 13px);
+  color: var(--text-sub);
+  margin-top: 3px;
+  font-family: var(--font-body);
+}
+
+.header-right {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* ─── Lang = Tertiary Size S (Figma) ─── */
+.btn-lang {
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  line-height: 20px;
+  height: 36px;
+  padding: 0 16px;
+  border: 2px solid var(--figma-tertiary-border, #D3D5D9);
+  background: var(--bg, #fff);
+  color: var(--text, #15171A);
+  cursor: pointer;
+  border-radius: 12px;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn-lang:hover { background: var(--figma-tertiary-hover, #F9FAFB); }
+.btn-lang.active {
+  background: var(--figma-primary, #1A82FF);
+  color: #fff;
+  border-color: var(--figma-primary, #1A82FF);
+}
+
+.timer {
+  font-size: clamp(18px, 4vw, 22px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+  color: var(--timer-color);
+}
+
+/* ─── 진행도 ─── */
+.progress-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.progress-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: var(--font-body);
+  white-space: nowrap;
+}
+
+.progress-track {
+  flex: 1;
+  height: 2px;
+  background: var(--progress-track);
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--progress-fill);
+  transition: width 0.3s;
+}
+
+.progress-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--progress-count);
+  white-space: nowrap;
+  font-family: var(--font-body);
+}
+
+/* ─── 지시문 ─── */
+.instructions {
+  font-size: clamp(11px, 2vw, 12px);
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  border-left: 2px solid var(--instruction-border);
+  padding-left: 10px;
+}
+
+/* ─── 메인 레이아웃 ─── */
+.main {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  min-width: 0;
+  transition: opacity 0.25s ease;
+}
+
+/* ─── 그리드 카드 ─── */
+.grid-card {
+  flex: 0 0 auto;
+}
+
+.grid {
+  --cell: clamp(32px, 5vw, 42px);
+  display: grid;
+  gap: 2px;
+}
+
+.cell {
+  width: var(--cell);
+  height: var(--cell);
+  background: var(--cell-blocked);
+  border-radius: var(--cell-radius);
+}
+
+.cell.open {
+  background: var(--cell-open);
+  border: 1.5px solid var(--cell-open-border);
+  border-radius: var(--cell-radius);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.1s, border-color 0.1s;
+  user-select: none;
+  outline: none;
+}
+
+.cell.open:hover        { background: var(--cell-hover); }
+.cell.open.in-word      { background: var(--cell-inword); border-color: var(--cell-inword-border); }
+.cell.open:focus        { background: var(--cell-focus); border-color: var(--cell-focus-border); border-width: 2px; }
+.cell.open.correct      { background: var(--cell-correct); border-color: var(--cell-correct-border); }
+.cell.open.error        { background: var(--cell-error); border-color: var(--cell-error-border); }
+
+.cell-num {
+  position: absolute;
+  top: 2px;
+  left: 3px;
+  font-size: clamp(7px, 1.4vw, 9px);
+  font-weight: 700;
+  color: var(--clue-num);
+  line-height: 1;
+  font-family: var(--font-body);
+}
+
+.cell-letter {
+  font-size: clamp(15px, 4vw, 22px);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1;
+  text-transform: uppercase;
+  font-family: var(--font-display);
+}
+
+.cell-letter.is-hint { color: var(--hint-color); font-style: italic; }
+
+/* ─── 단서 카드 ─── */
+.clues-card {
+  flex: 1 1 0;
+  min-width: 250px;
+  max-height: 65vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.clues-scroll {
+  flex: 1;
+  overflow-y: auto;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  min-height: 0;
+}
+
+.clue-section + .clue-section { margin-top: 20px; }
+
+.clue-section-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--clue-num);
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--clue-section-border);
+  font-family: var(--font-body);
+}
+
+.clue-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 6px;
+  cursor: pointer;
+  transition: background 0.1s;
+  margin-bottom: 1px;
+  border-radius: 2px;
+}
+
+.clue-item:hover { background: var(--clue-hover); }
+.clue-item.active { background: var(--clue-active); }
+.clue-item.done .clue-text { color: var(--clue-done); text-decoration: line-through; }
+
+.clue-num-badge {
+  min-width: 18px;
+  height: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--clue-num);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 1px;
+  flex-shrink: 0;
+  font-family: var(--font-body);
+}
+
+.clue-item.active .clue-num-badge { color: var(--text); }
+.clue-item.done .clue-num-badge  { color: var(--clue-done); }
+
+.clue-text {
+  font-size: clamp(11px, 2.2vw, 13px);
+  color: var(--clue-text);
+  line-height: 1.45;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  font-family: var(--font-body);
+}
+
+.clue-blanks {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.blank {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 14px;
+  height: 20px;
+  border-bottom: 1.5px solid var(--blank-border);
+  font-size: 11px;
+  font-weight: 700;
+  font-family: var(--font-display);
+  color: transparent;
+  text-transform: uppercase;
+  line-height: 1;
+  padding-bottom: 1px;
+}
+
+.blank.typed  { color: var(--blank-typed); border-bottom-color: var(--accent); }
+.blank.filled { color: var(--blank-filled); border-bottom-color: var(--blank-filled); }
+.blank.hinted { color: var(--blank-hinted); border-bottom-color: var(--blank-hinted); }
+
+/* ─── 버튼 ─── */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  border-top: 1px solid var(--action-border);
+  padding-top: 14px;
+}
+
+/* ─── Figma Button Design System ───
+   Primary: #1A82FF solid → Check
+   Secondary: #1A82FF border → Hint
+   Tertiary: #D3D5D9 border → Back, Lang
+   Size M: h48, px32, 14px, radius 12
+   Size S: h36, px16, 14px, radius 12
+   ─── */
+
+.btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 32px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  transition: background 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
+  white-space: nowrap;
+  line-height: 20px;
+}
+
+.btn:active { opacity: 0.85; }
+
+/* ─── Check = Primary (Figma) ─── */
+.btn-check {
+  background: var(--figma-primary, #1A82FF);
+  color: #fff;
+  border: 2px solid transparent;
+}
+.btn-check:hover {
+  background: linear-gradient(90deg, rgba(0,0,0,0.05), rgba(0,0,0,0.05)),
+              linear-gradient(90deg, var(--figma-primary, #1A82FF), var(--figma-primary, #1A82FF));
+}
+.btn-check:active {
+  background: linear-gradient(90deg, rgba(0,0,0,0.1), rgba(0,0,0,0.1)),
+              linear-gradient(90deg, var(--figma-primary, #1A82FF), var(--figma-primary, #1A82FF));
+}
+
+/* ─── Hint = Secondary (Figma) ─── */
+.btn-hint {
+  background: var(--bg, #fff);
+  color: var(--figma-primary, #1A82FF);
+  border: 2px solid var(--figma-primary, #1A82FF);
+}
+.btn-hint:hover {
+  background: rgba(26, 130, 255, 0.05);
+  color: #187CF2;
+}
+.btn-hint:active {
+  background: rgba(26, 130, 255, 0.1);
+  color: #1775E5;
+}
+
+/* ─── Back = Tertiary Size S (Figma) ─── */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 36px;
+  padding: 0 16px;
+  background: var(--bg, #fff);
+  border: 2px solid var(--figma-tertiary-border, #D3D5D9);
+  color: var(--text, #15171A);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0;
+  line-height: 20px;
+  transition: background 0.15s, border-color 0.15s;
+}
+.btn-back:hover {
+  background: var(--figma-tertiary-hover, #F9FAFB);
+}
+.btn-back:active {
+  background: var(--figma-tertiary-pressed, #F3F4F6);
+}
+
+/* ═══════════════════════════════════════════
+   레이아웃 시스템 — body[data-layout="xxx"]
+   ═══════════════════════════════════════════ */
+
+/* ─── Layout: Vertical (그리드 위, 단서 아래) ─── */
+body[data-layout="vertical"] .clues-toggle,
+body[data-layout="reversed"] .clues-toggle,
+body[data-layout="stacked"] .clues-toggle { display: none !important; }
+
+body[data-layout="vertical"] .main {
+  flex-direction: column;
+  align-items: center;
+}
+body[data-layout="vertical"] .grid-card {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+body[data-layout="vertical"] .clues-card {
+  max-height: none;
+  width: 100%;
+}
+body[data-layout="vertical"] .clues-scroll {
+  overflow-y: visible;
+  max-height: none;
+}
+
+/* ─── Layout: Reversed (단서 왼쪽, 그리드 오른쪽) ─── */
+body[data-layout="reversed"] .main {
+  flex-direction: row-reverse;
+}
+
+/* ─── Layout: Compact (그리드 풀사이즈, 단서 오버레이) ─── */
+body[data-layout="compact"] .main {
+  position: relative;
+}
+body[data-layout="compact"] .grid-card {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+body[data-layout="compact"] .grid {
+  --cell: clamp(38px, 7vw, 52px);
+}
+body[data-layout="compact"] .clues-card {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-height: 45vh;
+  background: var(--bg);
+  border-top: 2px solid var(--accent);
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+  padding: 12px 16px;
+  z-index: 100;
+  transition: transform 0.3s ease;
+  border-radius: 16px 16px 0 0;
+}
+body[data-layout="compact"] .clues-card.collapsed {
+  transform: translateY(calc(100% - 44px));
+}
+body[data-layout="compact"] .clues-card .clues-toggle {
+  display: flex;
+}
+
+/* ─── Layout: Split (Across 왼쪽 | 그리드 가운데 | Down 오른쪽) ─── */
+body[data-layout="split"] .app-container {
+  max-width: 1100px;
+}
+body[data-layout="split"] .main {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-rows: auto auto;
+  gap: 16px 24px;
+  align-items: start;
+}
+body[data-layout="split"] .clues-toggle {
+  display: none !important;
+}
+body[data-layout="split"] .grid-card {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  justify-content: center;
+  align-self: start;
+}
+body[data-layout="split"] .clues-card {
+  display: contents;
+}
+body[data-layout="split"] .clues-scroll {
+  display: contents;
+}
+body[data-layout="split"] .clue-section:first-child {
+  grid-column: 1;
+  grid-row: 1;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-right: 8px;
+  align-self: start;
+}
+body[data-layout="split"] .clue-section:last-child {
+  grid-column: 3;
+  grid-row: 1;
+  max-height: 70vh;
+  overflow-y: auto;
+  padding-left: 8px;
+  align-self: start;
+}
+body[data-layout="split"] .clue-section + .clue-section {
+  margin-top: 0;
+}
+body[data-layout="split"] .actions {
+  grid-column: 1 / 4;
+  grid-row: 2;
+  border-top: 1px solid var(--action-border);
+  padding-top: 14px;
+  margin-top: 8px;
+}
+
+/* ─── Layout: Stacked (그리드 중앙 + 단서 2열 아래) ─── */
+body[data-layout="stacked"] .main {
+  flex-direction: column;
+  align-items: center;
+}
+body[data-layout="stacked"] .grid-card {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+body[data-layout="stacked"] .clues-card {
+  max-height: none;
+  width: 100%;
+}
+body[data-layout="stacked"] .clues-scroll {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  overflow-y: visible;
+  max-height: none;
+}
+body[data-layout="stacked"] .clue-section + .clue-section {
+  margin-top: 0;
+}
+
+/* ─── 레이아웃 전환 버튼 ─── */
+.layout-picker {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 1.5px solid var(--accent-light);
+}
+.layout-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 1.5px solid var(--accent-light);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+  padding: 0;
+}
+.layout-btn:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+  transform: scale(1.08);
+}
+.layout-btn.active {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+.layout-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ─── Compact 모드: 단서 토글 버튼 ─── */
+.clues-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4px 0 8px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  gap: 6px;
+}
+.clues-toggle::before {
+  content: '';
+  width: 40px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--accent-light);
+}
+
+/* ─── 반응형: 좁은 화면 ─── */
+@media (max-width: 520px) {
+  .main {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .grid-card {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .grid {
+    --cell: clamp(40px, 15vw, 56px);
+  }
+  .clues-card {
+    max-height: none;
+  }
+  .clues-scroll {
+    overflow-y: visible;
+    max-height: none;
+  }
+}
+
+/* ─── 정답 축하 애니메이션 ─── */
+@keyframes cellPop {
+  0%   { transform: scale(1);    background: var(--cell-open); }
+  30%  { transform: scale(1.25); background: var(--cell-celebrate-mid); border-color: var(--cell-celebrate-mid-border); }
+  65%  { transform: scale(0.93); background: var(--cell-celebrate-end); }
+  100% { transform: scale(1);    background: var(--cell-correct); border-color: var(--cell-correct-border); }
+}
+
+.cell.open.celebrate {
+  animation: cellPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  z-index: 1;
+}
+
+@keyframes clueCorrect {
+  0%   { background: var(--clue-celebrate); }
+  60%  { background: var(--clue-celebrate-mid); }
+  100% { background: transparent; }
+}
+
+.clue-item.celebrate {
+  animation: clueCorrect 0.7s ease forwards;
+}
+
+/* ─── 스크롤바 ─── */
+.clues-scroll::-webkit-scrollbar { width: 4px; }
+.clues-scroll::-webkit-scrollbar-track { background: transparent; }
+.clues-scroll::-webkit-scrollbar-thumb { background: var(--accent-light); }
+.clues-scroll::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* ─── 모바일 온스크린 키보드 ─── */
+.keyboard {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 4px;
+  margin-top: 16px;
+  background: var(--kb-bg);
+  border-top: 1.5px solid var(--kb-border);
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .keyboard { display: flex; }
+}
+
+.kb-row {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+
+.kb-key {
+  width: clamp(32px, 8vw, 44px);
+  height: clamp(38px, 10vw, 48px);
+  border: 1.5px solid var(--kb-border);
+  border-radius: 6px;
+  background: var(--kb-key-bg);
+  color: var(--text);
+  font-size: clamp(13px, 3.5vw, 16px);
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.1s;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.kb-key:active { background: var(--kb-key-active); }
+.kb-key-wide { width: clamp(48px, 12vw, 64px); font-size: clamp(15px, 4vw, 20px); }
+
+/* ═══════════════════════════════════════════
+   Hades 전용: 그리스 신전 장식 느낌
+   ═══════════════════════════════════════════ */
+body[data-theme="hades"] {
+  background:
+    /* 미묘한 대리석 텍스처 패턴 */
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 40px,
+      rgba(180, 140, 100, 0.03) 40px,
+      rgba(180, 140, 100, 0.03) 80px
+    ),
+    linear-gradient(170deg, #F8F0E8 0%, #F2E4D4 50%, #F8F0E8 100%);
+  background-attachment: fixed;
+}
+
+/* 헤더: 이중 테두리 + 금빛 그라데이션 제목 */
+body[data-theme="hades"] .header {
+  border-bottom: 3px double #D0A888;
+  padding-bottom: 16px;
+}
+
+body[data-theme="hades"] .header-left h1 {
+  background: linear-gradient(180deg, #8A3030, #D4944C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: none;
+  letter-spacing: 1.5px;
+}
+
+/* 그리드 전체: 이중 테두리 프레임 */
+body[data-theme="hades"] .grid {
+  padding: 6px;
+  border: 3px double #D0A888;
+  background: rgba(200, 170, 130, 0.08);
+}
+
+/* 셀: 미묘한 음각 + 금빛 포커스 */
+body[data-theme="hades"] .cell.open {
+  box-shadow: inset 1px 1px 3px rgba(80, 30, 30, 0.1), inset -1px -1px 0 rgba(255,255,255,0.5);
+  border-width: 1.5px;
+}
+
+body[data-theme="hades"] .cell.open:focus {
+  box-shadow: 0 0 0 2.5px rgba(212, 148, 76, 0.4), inset 1px 1px 2px rgba(80, 30, 30, 0.08);
+  border-color: #D4944C;
+}
+
+body[data-theme="hades"] .cell.open.correct {
+  box-shadow: inset 0 0 6px rgba(104, 168, 88, 0.15), 0 1px 3px rgba(104, 168, 88, 0.2);
+}
+
+body[data-theme="hades"] .cell.blocked {
+  background: linear-gradient(135deg, #4A2828, #3A1818);
+  border: 1px solid rgba(180, 140, 100, 0.2);
+}
+
+/* 단서 카드: 스크롤 장식 느낌 */
+body[data-theme="hades"] .clues-card {
+  border: 2px solid #D8C0A0;
+  border-top: 3px double #D0A888;
+  border-bottom: 3px double #D0A888;
+  padding: 12px;
+  background: rgba(255, 248, 240, 0.5);
+}
+
+body[data-theme="hades"] .clue-section-title {
+  color: #C03030;
+  border-bottom: 2px double #D8C0A0;
+  letter-spacing: 3px;
+}
+
+body[data-theme="hades"] .clue-item.active {
+  border-left: 3px solid #C03030;
+  padding-left: 8px;
+}
+
+/* 버튼: 금테두리 장식 */
+body[data-theme="hades"] .btn-check {
+  background: linear-gradient(135deg, #C03030, #981818);
+  border: 2px solid #D4944C;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.15);
+}
+
+body[data-theme="hades"] .btn-check:hover {
+  background: linear-gradient(135deg, #D03838, #A82020);
+}
+
+body[data-theme="hades"] .btn-hint {
+  border: 2px solid #D8C0A0;
+}
+
+/* 진행바: 금빛 장식 */
+body[data-theme="hades"] .progress-track {
+  height: 3px;
+  background: #E0C8B0;
+}
+
+body[data-theme="hades"] .progress-fill {
+  background: linear-gradient(90deg, #C03030, #D4944C);
+}
+
+/* ═══════════════════════════════════════════
+   Persona 5 전용: 날카로운 사선, 볼드 UI
+   ═══════════════════════════════════════════ */
+body[data-theme="persona5"] {
+  background:
+    /* 날카로운 사선 패턴 */
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 30px,
+      rgba(224, 32, 48, 0.02) 30px,
+      rgba(224, 32, 48, 0.02) 32px
+    ),
+    #F2F0F0;
+}
+
+body[data-theme="persona5"] .header {
+  border-bottom: 3px solid #1A1A1A;
+}
+
+body[data-theme="persona5"] .header-left h1 {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-style: italic;
+  transform: skewX(-4deg);
+  display: inline-block;
+}
+
+body[data-theme="persona5"] .grid {
+  border: 3px solid #1A1A1A;
+  padding: 3px;
+  background: #1A1A1A;
+  transform: skewX(-1deg);
+}
+
+body[data-theme="persona5"] .cell.open {
+  border: 2px solid #1A1A1A;
+  transition: background 0.05s;
+}
+
+body[data-theme="persona5"] .cell.open:focus {
+  background: #FFD0D0;
+  box-shadow: inset 0 0 0 2px #E02030;
+}
+
+body[data-theme="persona5"] .cell.blocked {
+  background: #E02030;
+}
+
+body[data-theme="persona5"] .cell-letter {
+  font-weight: 900;
+  font-style: italic;
+}
+
+body[data-theme="persona5"] .clues-card {
+  border: 3px solid #1A1A1A;
+  background: #FFFFFF;
+  transform: skewX(-1deg);
+}
+
+body[data-theme="persona5"] .clue-section-title {
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  border-bottom: 3px solid #1A1A1A;
+}
+
+body[data-theme="persona5"] .clue-item.active {
+  background: rgba(224, 32, 48, 0.08);
+  border-left: 4px solid #E02030;
+  padding-left: 6px;
+}
+
+body[data-theme="persona5"] .btn-check {
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: 3px solid #1A1A1A;
+  transform: skewX(-4deg);
+}
+
+body[data-theme="persona5"] .btn-hint {
+  font-weight: 900;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: 3px solid #1A1A1A;
+  transform: skewX(-4deg);
+}
+
+body[data-theme="persona5"] .btn-check:hover,
+body[data-theme="persona5"] .btn-hint:hover {
+  transform: skewX(-4deg) translateY(-2px);
+}
+
+body[data-theme="persona5"] .progress-track {
+  height: 4px;
+  background: #DDD;
+  transform: skewX(-4deg);
+}
+
+body[data-theme="persona5"] .timer {
+  font-weight: 900;
+  font-style: italic;
+}
+
+body[data-theme="persona5"] .kb-key {
+  border: 2px solid #1A1A1A;
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* ═══════════════════════════════════════════
+   Animal Crossing 전용: 파스텔 아기자기
+   ═══════════════════════════════════════════ */
+body[data-theme="animalcrossing"] {
+  background:
+    /* 부드러운 잔디 도트 패턴 */
+    radial-gradient(circle, rgba(122, 170, 136, 0.05) 1px, transparent 1px),
+    radial-gradient(circle, rgba(122, 170, 136, 0.03) 1px, transparent 1px),
+    #F4F6F4;
+  background-size: 16px 16px, 24px 24px;
+  background-position: 0 0, 8px 8px;
+}
+
+body[data-theme="animalcrossing"] .header {
+  border-bottom: 2px dashed #B0C8B8;
+}
+
+body[data-theme="animalcrossing"] .header-left h1 {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+body[data-theme="animalcrossing"] .grid {
+  padding: 8px;
+  background: rgba(122, 170, 136, 0.08);
+  border: 2px dashed #B0C8B8;
+  border-radius: 20px;
+}
+
+body[data-theme="animalcrossing"] .cell.open {
+  border: 2px solid #C8D0C8;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(122, 170, 136, 0.08);
+  transition: transform 0.1s;
+}
+
+body[data-theme="animalcrossing"] .cell.open:hover {
+  transform: scale(1.06) rotate(-1deg);
+  box-shadow: 0 3px 6px rgba(122, 170, 136, 0.1);
+}
+
+body[data-theme="animalcrossing"] .cell.open:focus {
+  border-color: #D0A848;
+  box-shadow: 0 0 0 3px rgba(208, 168, 72, 0.2);
+  transform: scale(1.06);
+}
+
+body[data-theme="animalcrossing"] .cell.blocked {
+  background: #8A9890;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.08);
+}
+
+body[data-theme="animalcrossing"] .clues-card {
+  background: rgba(250, 250, 248, 0.8);
+  border: 2px dashed #B0C8B8;
+  border-radius: 20px;
+  padding: 14px;
+}
+
+body[data-theme="animalcrossing"] .clue-section-title {
+  color: #D0A848;
+  border-bottom: 2px dashed #D0D8D0;
+  font-weight: 800;
+}
+
+body[data-theme="animalcrossing"] .clue-item {
+  border-radius: 12px;
+}
+
+body[data-theme="animalcrossing"] .clue-item.active {
+  background: #DDE8E0;
+  border: 1.5px dashed #98B8A0;
+}
+
+body[data-theme="animalcrossing"] .btn-check {
+  border-radius: 24px;
+  border: 2px solid #609878;
+  font-weight: 800;
+  box-shadow: 0 3px 0 #609878;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+body[data-theme="animalcrossing"] .btn-check:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0 #609878;
+}
+
+body[data-theme="animalcrossing"] .btn-check:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #609878;
+}
+
+body[data-theme="animalcrossing"] .btn-hint {
+  border-radius: 24px;
+  border: 2px solid #B0C8B8;
+  font-weight: 800;
+  box-shadow: 0 3px 0 #B0C8B8;
+}
+
+body[data-theme="animalcrossing"] .progress-track {
+  height: 8px;
+  border-radius: 4px;
+  border: 1.5px solid #C8D0C8;
+}
+
+body[data-theme="animalcrossing"] .progress-fill {
+  border-radius: 3px;
+}
+
+body[data-theme="animalcrossing"] .kb-key {
+  border: 2px solid #B8D8C0;
+  border-radius: 12px;
+  box-shadow: 0 2px 0 #A8D8B0;
+  font-weight: 700;
+}
+
+/* ═══════════════════════════════════════════
+   신문 크로스워드 전용: 진짜 종이 신문
+   ═══════════════════════════════════════════ */
+body[data-theme="newspaper"] {
+  background: #F5F2EC;
+  background-image:
+    /* 미묘한 종이 결 텍스처 */
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 28px,
+      rgba(0, 0, 0, 0.015) 28px,
+      rgba(0, 0, 0, 0.015) 29px
+    );
+}
+
+body[data-theme="newspaper"] .header {
+  border-bottom: 2px solid #1A1A1A;
+  border-top: 4px double #1A1A1A;
+  padding-top: 10px;
+}
+
+body[data-theme="newspaper"] .header-left h1 {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: clamp(20px, 4.5vw, 28px);
+}
+
+body[data-theme="newspaper"] .header-left p {
+  font-style: italic;
+}
+
+body[data-theme="newspaper"] .grid {
+  border: 2px solid #1A1A1A;
+  padding: 0;
+  gap: 0;
+}
+
+body[data-theme="newspaper"] .cell {
+  border-radius: 0;
+}
+
+body[data-theme="newspaper"] .cell.open {
+  border: 1px solid #1A1A1A;
+  border-radius: 0;
+}
+
+body[data-theme="newspaper"] .cell.blocked {
+  background: #1A1A1A;
+}
+
+body[data-theme="newspaper"] .cell-letter {
+  font-family: 'Times New Roman', serif;
+}
+
+body[data-theme="newspaper"] .clues-card {
+  border-top: 2px solid #1A1A1A;
+  padding-top: 12px;
+}
+
+body[data-theme="newspaper"] .clue-section-title {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  border-bottom: 1px solid #1A1A1A;
+  font-size: 10px;
+}
+
+body[data-theme="newspaper"] .clue-text {
+  font-style: italic;
+}
+
+body[data-theme="newspaper"] .clue-item.active {
+  background: #FFFDE0;
+}
+
+body[data-theme="newspaper"] .btn-check {
+  border: 2px solid #1A1A1A;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+body[data-theme="newspaper"] .btn-hint {
+  border: 1px solid #1A1A1A;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+body[data-theme="newspaper"] .progress-track {
+  height: 1px;
+  background: #1A1A1A;
+}
+
+body[data-theme="newspaper"] .progress-fill {
+  height: 3px;
+  margin-top: -1px;
+}
+
+body[data-theme="newspaper"] .instructions {
+  font-style: italic;
+  border-left: 2px solid #1A1A1A;
+}
+
+body[data-theme="newspaper"] .kb-key {
+  border: 1px solid #1A1A1A;
+  border-radius: 0;
+  font-family: 'Times New Roman', serif;
+}
+
+/* ═══════════════════════════════════════════
+   노트북 전용: 연습장 손글씨 느낌
+   ═══════════════════════════════════════════ */
+body[data-theme="notebook"] {
+  background:
+    /* 줄노트 라인 */
+    repeating-linear-gradient(
+      transparent,
+      transparent 27px,
+      rgba(40, 72, 160, 0.08) 27px,
+      rgba(40, 72, 160, 0.08) 28px
+    ),
+    /* 왼쪽 빨간 마진선 */
+    linear-gradient(90deg, transparent 59px, rgba(208, 80, 80, 0.2) 59px, rgba(208, 80, 80, 0.2) 61px, transparent 61px),
+    #FAFAF6;
+}
+
+body[data-theme="notebook"] .header {
+  border-bottom: none;
+  padding-bottom: 8px;
+}
+
+body[data-theme="notebook"] .header-left h1 {
+  font-weight: 700;
+}
+
+body[data-theme="notebook"] .grid {
+  padding: 6px;
+  background: rgba(40, 72, 160, 0.03);
+  border: 1.5px dashed #90A8D8;
+  border-radius: 4px;
+}
+
+body[data-theme="notebook"] .cell.open {
+  border: 1.5px solid #90A8D8;
+  border-radius: 2px;
+  border-style: dashed;
+}
+
+body[data-theme="notebook"] .cell.open:focus {
+  border-style: solid;
+  border-color: #2848A0;
+  background: #D0DCFA;
+}
+
+body[data-theme="notebook"] .cell.blocked {
+  background: #C8C0B8;
+  border-radius: 2px;
+  opacity: 0.4;
+}
+
+body[data-theme="notebook"] .cell-letter {
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  font-weight: 700;
+}
+
+body[data-theme="notebook"] .clues-card {
+  border-left: 2px solid rgba(208, 80, 80, 0.2);
+  padding-left: 14px;
+  background: transparent;
+}
+
+body[data-theme="notebook"] .clue-section-title {
+  text-decoration: underline;
+  text-decoration-style: double;
+  text-decoration-color: #6880C0;
+  text-underline-offset: 3px;
+  border-bottom: none;
+  font-weight: 700;
+}
+
+body[data-theme="notebook"] .clue-item.active {
+  background: #E4EAFA;
+  border-radius: 4px;
+  border-left: 3px solid #2848A0;
+  padding-left: 6px;
+}
+
+body[data-theme="notebook"] .btn-check {
+  border: 2px solid #2848A0;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 2px 2px 0 rgba(40, 72, 160, 0.15);
+}
+
+body[data-theme="notebook"] .btn-hint {
+  border: 1.5px dashed #90A8D8;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+body[data-theme="notebook"] .progress-track {
+  height: 4px;
+  border: 1px dashed #C8D0E0;
+  background: transparent;
+  border-radius: 2px;
+}
+
+body[data-theme="notebook"] .instructions {
+  border-left: 2px solid #D05050;
+  font-style: italic;
+}
+
+body[data-theme="notebook"] .timer {
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+}
+
+body[data-theme="notebook"] .kb-key {
+  border: 1.5px dashed #90A8D8;
+  border-radius: 4px;
+  font-family: 'Comic Sans MS', cursive;
+  font-weight: 700;
+}
+
+/* ═══════════════════════════════════════════
+   Monument Valley 전용: 파스텔 기하학, 몽환적
+   ═══════════════════════════════════════════ */
+body[data-theme="monument"] {
+  background:
+    /* 이소메트릭 삼각형 패턴 */
+    linear-gradient(60deg, rgba(200, 184, 208, 0.04) 25%, transparent 25%),
+    linear-gradient(-60deg, rgba(200, 184, 208, 0.04) 25%, transparent 25%),
+    linear-gradient(60deg, transparent 75%, rgba(232, 152, 122, 0.03) 75%),
+    linear-gradient(-60deg, transparent 75%, rgba(232, 152, 122, 0.03) 75%),
+    #F0EDE8;
+  background-size: 40px 70px;
+}
+
+body[data-theme="monument"] .header {
+  border-bottom: 1px solid #D8D0E0;
+}
+
+body[data-theme="monument"] .header-left h1 {
+  font-weight: 300;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  font-size: clamp(14px, 3vw, 20px);
+}
+
+body[data-theme="monument"] .header-left p {
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+/* 그리드: 이소메트릭 그림자 */
+body[data-theme="monument"] .grid {
+  padding: 2px;
+  box-shadow: 6px 6px 0 #D8D0E0, 12px 12px 0 #E8E0F0;
+}
+
+body[data-theme="monument"] .cell.open {
+  border: 1px solid #D8D0E0;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+body[data-theme="monument"] .cell.open:focus {
+  box-shadow: 3px 3px 0 rgba(232, 152, 122, 0.3);
+  transform: translate(-1px, -1px);
+}
+
+body[data-theme="monument"] .cell.blocked {
+  background: #C8B8D0;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.15);
+}
+
+body[data-theme="monument"] .cell-letter {
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/* 단서 카드: 떠있는 카드 */
+body[data-theme="monument"] .clues-card {
+  background: #FAF8F5;
+  box-shadow: 4px 4px 0 #D8D0E0;
+  border: 1px solid #D8D0E0;
+  padding: 12px;
+}
+
+body[data-theme="monument"] .clue-section-title {
+  font-weight: 300;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  font-size: 9px;
+  border-bottom: 1px solid #E8E0F0;
+}
+
+body[data-theme="monument"] .clue-item.active {
+  background: rgba(232, 152, 122, 0.08);
+}
+
+/* 버튼: 기하학적 플랫 */
+body[data-theme="monument"] .btn-check {
+  font-weight: 300;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 11px;
+  box-shadow: 3px 3px 0 #D8D0E0;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+body[data-theme="monument"] .btn-check:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #D8D0E0;
+}
+
+body[data-theme="monument"] .btn-hint {
+  font-weight: 300;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 11px;
+  border: 1px solid #D8D0E0;
+  box-shadow: 3px 3px 0 #E8E0F0;
+}
+
+body[data-theme="monument"] .progress-track {
+  height: 2px;
+}
+
+body[data-theme="monument"] .timer {
+  font-weight: 300;
+  letter-spacing: 5px;
+}
+
+body[data-theme="monument"] .instructions {
+  letter-spacing: 1px;
+  font-weight: 300;
+}
+
+body[data-theme="monument"] .kb-key {
+  border: 1px solid #D8D0E0;
+  font-weight: 300;
+  letter-spacing: 1px;
+  box-shadow: 2px 2px 0 #E8E0F0;
+}
+
+/* ═══════════════════════════════════════════
+   Stardew Valley 전용: 픽셀아트 농장 감성
+   ═══════════════════════════════════════════ */
+body[data-theme="stardew"] {
+  background:
+    /* 흙밭 도트 패턴 */
+    radial-gradient(circle, rgba(106, 88, 64, 0.04) 1px, transparent 1px),
+    #F5F0E0;
+  background-size: 8px 8px;
+}
+
+body[data-theme="stardew"] .header {
+  border-bottom: 3px solid #C8B890;
+  border-image: repeating-linear-gradient(
+    90deg, #C8B890, #C8B890 4px, transparent 4px, transparent 8px
+  ) 3;
+}
+
+body[data-theme="stardew"] .header-left h1 {
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 0 rgba(106, 88, 64, 0.08);
+}
+
+/* 그리드: 나무 프레임 */
+body[data-theme="stardew"] .grid {
+  padding: 5px;
+  border: 3px solid #A09070;
+  background: #E8E0C8;
+  box-shadow: inset 2px 2px 0 rgba(255,255,255,0.3), inset -2px -2px 0 rgba(0,0,0,0.05), 3px 3px 0 rgba(106, 88, 64, 0.12);
+}
+
+/* 셀: 픽셀 느낌 — 각진 테두리 */
+body[data-theme="stardew"] .cell.open {
+  border: 2px solid #C8B890;
+  image-rendering: pixelated;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.5), inset -1px -1px 0 rgba(0,0,0,0.05);
+}
+
+body[data-theme="stardew"] .cell.open:focus {
+  border-color: #6A9840;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.5), 0 0 0 2px rgba(106, 152, 64, 0.25);
+  background: #D0E8A8;
+}
+
+body[data-theme="stardew"] .cell.blocked {
+  background: #6A5840;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.1), inset -1px -1px 0 rgba(0,0,0,0.15);
+}
+
+body[data-theme="stardew"] .cell-letter {
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+}
+
+/* 단서 카드: 나무 간판 */
+body[data-theme="stardew"] .clues-card {
+  border: 3px solid #A09070;
+  background: #FFF8E8;
+  padding: 12px;
+  box-shadow: 3px 3px 0 rgba(106, 88, 64, 0.12);
+}
+
+body[data-theme="stardew"] .clue-section-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+  border-bottom: 2px solid #D0C0A0;
+  color: #C87050;
+}
+
+body[data-theme="stardew"] .clue-item.active {
+  background: #E8E0C0;
+  border-left: 3px solid #6A9840;
+  padding-left: 6px;
+}
+
+/* 버튼: 픽셀 UI 느낌 */
+body[data-theme="stardew"] .btn-check {
+  border: 3px solid #508030;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.2), 2px 2px 0 rgba(0,0,0,0.1);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+body[data-theme="stardew"] .btn-check:active {
+  transform: translateY(2px);
+  box-shadow: inset 1px 1px 0 rgba(0,0,0,0.1);
+}
+
+body[data-theme="stardew"] .btn-hint {
+  border: 3px solid #C8B890;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.3), 2px 2px 0 rgba(0,0,0,0.08);
+  font-weight: 700;
+}
+
+body[data-theme="stardew"] .progress-track {
+  height: 6px;
+  border: 2px solid #C8B890;
+  background: #E8E0C8;
+}
+
+body[data-theme="stardew"] .progress-fill {
+  border-radius: 0;
+}
+
+body[data-theme="stardew"] .kb-key {
+  border: 2px solid #C8B890;
+  box-shadow: inset 1px 1px 0 rgba(255,255,255,0.3), 1px 1px 0 rgba(0,0,0,0.08);
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+}
+
+/* ═══════════════════════════════════════════
+   칠판 전용: 분필 글씨 학교 느낌
+   ═══════════════════════════════════════════ */
+body[data-theme="chalkboard"] {
+  background:
+    /* 칠판 질감 */
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(0, 0, 0, 0.02) 3px,
+      rgba(0, 0, 0, 0.02) 4px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 3px,
+      rgba(0, 0, 0, 0.01) 3px,
+      rgba(0, 0, 0, 0.01) 4px
+    ),
+    linear-gradient(170deg, #2B4038 0%, #304838 40%, #283830 70%, #2B4038 100%);
+  background-attachment: fixed;
+}
+
+/* 헤더: 분필 밑줄 */
+body[data-theme="chalkboard"] .header {
+  border-bottom: 2px dashed rgba(232, 224, 208, 0.2);
+}
+
+body[data-theme="chalkboard"] .header-left h1 {
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* 그리드: 분필 테두리 */
+body[data-theme="chalkboard"] .grid {
+  padding: 4px;
+  border: 2px dashed rgba(232, 224, 208, 0.2);
+}
+
+body[data-theme="chalkboard"] .cell.open {
+  border: 1.5px dashed rgba(232, 224, 208, 0.25);
+}
+
+body[data-theme="chalkboard"] .cell.open:focus {
+  border-style: solid;
+  border-color: #FFDC64;
+  box-shadow: 0 0 8px rgba(255, 220, 100, 0.2);
+}
+
+body[data-theme="chalkboard"] .cell.open.correct {
+  border-color: rgba(160, 220, 140, 0.5);
+}
+
+body[data-theme="chalkboard"] .cell.blocked {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+body[data-theme="chalkboard"] .cell-letter {
+  text-shadow: 0 0 3px rgba(232, 224, 208, 0.3);
+  font-weight: 700;
+}
+
+/* 단서: 분필 노트 */
+body[data-theme="chalkboard"] .clues-card {
+  border-left: 2px dashed rgba(232, 224, 208, 0.15);
+  padding-left: 14px;
+}
+
+body[data-theme="chalkboard"] .clue-section-title {
+  color: #FFDC64;
+  border-bottom: 1px dashed rgba(255, 220, 100, 0.2);
+  text-shadow: 0 0 4px rgba(255, 220, 100, 0.2);
+  letter-spacing: 3px;
+}
+
+body[data-theme="chalkboard"] .clue-item.active {
+  background: rgba(255, 220, 100, 0.06);
+  border-left: 2px solid rgba(255, 220, 100, 0.4);
+  padding-left: 6px;
+}
+
+body[data-theme="chalkboard"] .clue-text {
+  text-shadow: 0 0 2px rgba(232, 224, 208, 0.15);
+}
+
+/* 버튼: 분필 박스 */
+body[data-theme="chalkboard"] .btn-check {
+  border: 2px dashed rgba(232, 224, 208, 0.3);
+  text-shadow: 0 0 3px rgba(232, 224, 208, 0.2);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+body[data-theme="chalkboard"] .btn-check:hover {
+  border-style: solid;
+  background: rgba(232, 224, 208, 0.12);
+}
+
+body[data-theme="chalkboard"] .btn-hint {
+  border: 1.5px dashed rgba(232, 224, 208, 0.2);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+body[data-theme="chalkboard"] .progress-track {
+  height: 3px;
+  border: 1px dashed rgba(232, 224, 208, 0.15);
+  background: transparent;
+}
+
+body[data-theme="chalkboard"] .timer {
+  text-shadow: 0 0 4px rgba(255, 220, 100, 0.2);
+}
+
+body[data-theme="chalkboard"] .instructions {
+  border-left: 2px dashed rgba(255, 220, 100, 0.2);
+  text-shadow: 0 0 2px rgba(232, 224, 208, 0.1);
+}
+
+body[data-theme="chalkboard"] .kb-key {
+  border: 1.5px dashed rgba(232, 224, 208, 0.2);
+  text-shadow: 0 0 2px rgba(232, 224, 208, 0.2);
+  font-weight: 700;
+}
